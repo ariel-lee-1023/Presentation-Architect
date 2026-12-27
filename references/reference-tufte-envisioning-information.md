@@ -1,95 +1,117 @@
 # Envisioning Information — Edward R. Tufte
-**Format**: Markdown plus selected PDF visual checks | **Pages**: 127 PDF pages | **Sections**: 6 | **Depth**: study
+**Format**: English text and illustrated PDF | **Pages**: 127 PDF pages | **Sections**: 6 chapters and a separate epilogue | **Depth**: study
+**Edition**: Graphics Press, 1990. Sixth printing, February 1998. Locators use the printed pages, one higher than the corresponding PDF page in the main text.
 
 ## Mental Model (read first)
-The world is multivariate; a flat display should help the reader see its relationships rather than impoverish them to fit a simple-looking page. Rich detail can make an overall pattern intelligible when it is organized in layers, repeated forms and coordinated scales. Clarity is a property of the arrangement and the reading task, not a synonym for low information density. Tufte's ideal of detailed inspection must still be adapted to projection distance, available time and the audience's access to the artifact.
+A flat sheet can carry a world of motion and several dimensions of evidence. The test is what the reader can see together. In a well-made map, a particular street is available for close inspection while the pattern of the city remains in view. Detail can give clarity by supplying context. A grid can destroy clarity by supplying a pattern of its own.
+
+The designs range across languages and centuries. The ambition is to find principles that travel between them. Many of the historical illustrations have been redrawn or edited for the comparison, as indicated in their credits (introduction, pp. 9–10).
 
 ## Frameworks & Structure
 ### 1. Escaping Flatland
-Source: chapter 1, printed pp. 12–35; opening at supplied Markdown lines 129–153.
+*Chapter 1, pp. 12–35.*
 
-- **Flatland** is the two-dimensional surface on which multidimensional realities must be represented. The design problem is to preserve meaningful dimensions and relations despite this limit. Adding artificial 3D effects is not, by itself, an escape.
-- **Information resolution**: improve the display's capacity to distinguish relevant detail. This may require a richer encoding, a larger readable surface or multiple coordinated views rather than fewer marks.
-- **Data density**: the amount of information per unit area can be increased when the result remains interpretable. Density is useful where it supports questions and comparisons; an unreadable reduced screenshot does not become excellent by containing many numbers.
-- **Overview and local detail**: different scales answer different questions. The Ise Shrine example combines a local perspective with a national route context. Make the relation between scales explicit rather than expecting the viewer to infer an unexplained jump.
-- **Multivariate arrangement**: use spatial position, repetition, labels and other compatible encodings to show more than a single dimension. Preserve the definitions and legends necessary to decode them.
-- **Respect for the reader**: informative detail is not a problem that must be disguised with illustration. If the content is irrelevant, decoration will not make it analytically useful.
-- **Boundary**: these are design arguments illustrated with historical artifacts, not a universal experimental theorem that more information always improves performance.
+**Flatland** is the plane on which the makers and readers of an image must meet. Information resolution concerns how finely the display can distinguish detail. Data density concerns how much information fits in a given area. A gain in either can come from a deliberate change in what the coordinates mean.
+
+**Change scale when the question changes.** In the Ise Shrine guide, a bird’s-eye view describes the immediate surroundings. At the edge, a flat national rail map trades perspective for the connections to major cities. Vertical labels in the horizontal landscape point to particular places. The guide gives a traveler both a place to inspect and a way to situate it.
+
+**Let the history of the observations change the design, pp. 18–22.** Telescopic drawings locate spots on the solar disk. A series of disks records change but requires fresh indexing for each image. Scheiner’s paths over one disk make simple tracks easier to follow until the paths themselves become tangled. For many years of observations, which coordinate is worth keeping?
+
+Maunder’s 1904 butterfly diagram keeps latitude and gives the other dimension to time. Activity is sparse beyond about 40 degrees north or south of the solar equator. In the plotted band a pattern emerges in each hemisphere, moving toward the equator, repeating and varying. The spread about the pattern becomes a subject of study in its own right. Losing a coordinate of each original picture has made the long record legible.
+
+**Change the view locally, pp. 24–26.** The 1937 Java railway plan runs time across the top and stations down the side. Direction appears in the slant of a line and relative speed in its steepness. Time and place come from a point on the line. Type of train and season of operation enter through the line code. At stations, a little aerial plan recovers the local geometry of the tracks that the route dimension had abstracted away. Six jobs for a diagonal leave room for other descriptions of the system.
+
+**Consider the pressure of the arrangement, p. 31.** A courtroom matrix of witnesses and crimes permits reading by row and column at the juror’s own pace. Runs of conspicuous marks dominate though only 37 percent of combinations are marked. The placement of particularly offensive acts at the top and bottom contributes to the impression. Free inspection and rhetorical force can coexist.
+
+A poster must speak at a distance. A map rewards close reading. The craft of typography, color and composition belongs to both. The low density appropriate to the first gives poor guidance for the second.
 
 ### 2. Micro / Macro Readings
-Source: chapter 2, printed pp. 37–51; especially the Manhattan map, Japanese mesh maps, timetables and context-switching discussion.
+*Chapter 2, pp. 37–51.*
 
-- **Micro/macro readings**: a viewer can perceive a global pattern and inspect a local case within the same organized display. Small marks aggregate into meaningful structures while retaining their individual identity.
-- **To clarify, add detail**: relevant detail can supply orientation, comparison and context that a simplified icon lacks. Ask which detail lets the reader answer a question, rather than adding detail indiscriminately.
-- **Personal reading paths**: a rich map or table lets different readers find different relevant entries. An explanatory overlay can guide attention without destroying that capacity.
-- **Mesh maps**: equal-sized spatial units can reduce distortions introduced by differently sized political regions and changing boundaries. The choice of spatial unit still affects interpretation; it is not a guarantee of neutral aggregation.
-- **Multifunctioning marks**: one organized element can carry more than one relation. In a timetable, position and digits can jointly express time, direction and service pattern. Economy means useful work per mark, not simply fewer marks.
-- **Stem-and-leaf timetables**: separate shared hour information from minute detail so individual departures remain readable within a compact schedule. A back-to-back arrangement can represent different directions or platforms. Preserve the key and grouping that make the code usable.
-- **Context switching**: replacing one display with another forces memory to carry relationships that could have remained visible. Keep the relevant frame when a comparison depends on it; do not make viewers reconstruct a table from successive fragments.
-- **Viewing-condition boundary**: the examples often reward close inspection of high-resolution print. For a distant audience, offer a readable overview, guided detail or a companion artifact rather than assuming the same microtext works on a screen.
+A small mark can preserve a particular fact and make a second fact visible in the aggregate. Establish both readings. Can a person locate the entry that matters to them? Does its position contribute to an intelligible whole?
+
+- **Orientation.** Constantine Anderson’s midtown Manhattan projection includes windows, street furniture, building names and addresses. Aerial detail at Senlis does something different. The disposition of houses traces the memory of fortifications that are no longer there.
+- **Equal areas.** A large, nearly empty district can dominate a map simply because of its area. Changing political boundaries also disturb comparisons through time. In the Japanese census maps, matching addresses to one-kilometer squares trades a great deal of preparatory work for consistent units. Density concentrations run along Tokyo’s railways. A separate map of the *proportion* of children reveals a suburban ring. Finding one’s own square and seeing the regional pattern require no change of display (pp. 40–41).
+- **Three readings of a name.** At Maya Ying Lin’s Vietnam Veterans Memorial, one inscription commemorates an individual, contributes a mark to the visual total and locates a death in approximate time. A chronological wall preserves the relation among people who served together. An alphabetical directory solves the different problem of finding one person. The visitor can approach a single name with the rising mass of names still in view (pp. 43–44).
+- **A digit as a counted mark.** In John Tukey’s stem-and-leaf plot, each digit helps state a value and lengthens the row that shows frequency. In the Yokohama timetable the stem gives the hour. Minute entries lengthen a row one train at a time. Their profile makes morning and evening peaks visible in the 292 daily departures. Writing every hour again would add 777 characters while obscuring frequency. A separate schedule grows leaves to either side of the hour for platforms 7–8 and 5–6. At the busiest times the line of minutes bends around the limits of the imposed grid (pp. 46–47).
+
+A visual field that stays in place allows readers to scan, sort, pause and retrace their steps. When a comparison is the task, scattering the relevant facts across successive views makes the reader reconstruct the context in memory. The remedy for difficult reading may be to restore just that context.
 
 ### 3. Layering and Separation
-Source: chapter 3, printed pp. 53–65; supplied Markdown lines 615–786.
+*Chapter 3, pp. 53–65.*
 
-- **Layering and separation**: distinguish kinds of information through value, color, line weight, spacing or typography so they coexist without competing equally. The goal is legible complexity, not a decorative collection of boxes.
-- **1 + 1 = 3 or more**, attributed to Josef Albers: adjacent elements generate additional perceived shapes, gaps or textures. A grid can produce distracting intersections that are not data. Inspect the combined field, not only each isolated mark.
-- **Figure and ground**: background structure influences what appears prominent. Ensure that data, annotation and scaffolding occupy distinct perceptual levels.
-- **Annotation as a separate layer**: distinguish explanation from the object being explained while placing them close enough to be used together. The calligraphy and technical-diagram examples use a second color to maintain this relation.
-- **Implicit typographic grid**: alignment and whitespace can organize a table without enclosing every number. Thin or absent rules can keep attention on the data; retain separators where their absence would cause misreading.
-- **Muted scaffolding**: soften repetitive frames, gridlines and containers before removing information. A quiet background can support stronger localized signals.
-- **Small saturated accents**: reserve intense color for limited areas, with quieter large backgrounds. Saturation is a scarce attention resource; coating every layer in strong color erases the hierarchy.
-- **Micro-data with macro-commentary**: the hospital-cost example places detailed charges in a temporal structure with explanatory narrative. The commentary helps readers interpret detail; it does not replace the evidence with a slogan.
-- **Empty space is active**: spacing between forms helps create boundaries and rhythm. A blank region can be functional in a dense display, just as detail can be functional in a simple one.
+**1 + 1 = 3 or more.** Two lines make a third visible thing, the bright path between them. Josef Albers’s formulation directs attention to the by-products of putting marks together. Multiply the lines and the empty spaces may produce a vigorous pattern that has no counterpart in the evidence.
+
+Inspect the field in layers. What is the primary signal? What identifies it, explains it or helps measure it? Which shapes arise only from the way the layers touch? Quiet the latter before sacrificing information.
+
+**When the grid does useful work.** In a timetable a strong lattice fights with the numbers and gives an internal train identifier the most prominent place. The revision moves New York departures to the top. Alignment and gaps in the type form much of the grid, while tiny leader dots read together as a gray line. Jan Tschichold’s exception matters. If columns are too close for reliable reading, a thin vertical rule may help. Similarly, a subdued calibration grid supports interpolation behind a trace. The thick one can swallow the signal.
+
+**When weight changes meaning.** The 1748 Nolli map of Rome sets bridge names and a little boat against vibrating river hatching. Lighten the hatching and the water can still ripple while names come forward. In the marshalling signals on p. 63, heavy frames, figures and type compete. Soften the silhouettes, separate the motion arrows from the labels and give the small lamps distinct color. Hundreds of radiating strokes around the lamps disappear because they suggest both light and trembling motion. The point is to distinguish which part moves.
+
+**When the space itself carries information.** Buildings in a detailed map leave narrow pale paths that describe roads. Color, size, value and shape distinguish other layers. On a much less differentiated map, contours, rivers, names and roads compete with one another. The more detailed map is easier to read.
+
+**Annotations belong near the subject.** A second color can distinguish part numbers from hundreds of parts, or commentary from the line it explains. In the redrawing of David Hellerstein’s 26-day account of intensive care, dates, charges and explanatory prose can each be followed. The narrative gives meaning to entries on the bill while the entries preserve the scale and timing of the costs.
 
 ### 4. Small Multiples
-Source: chapter 4, printed pp. 67–79; PDF page 66 visually inspected.
+*Chapter 4, pp. 67–79.*
 
-- **Compared to what?**: a quantitative claim needs a reference or alternative. Small multiples place related instances in view together so the comparison does not depend on memory.
-- **Constancy of design**: repeat a stable frame and let the data change. For numerical comparisons preserve compatible scales, units and definitions or disclose differences prominently. Variation in framing can masquerade as variation in the phenomenon.
-- **Indexing**: organize panels by category, time or another meaningful variable. Labels and ordering turn repetition into analysis; arbitrary thumbnail arrangement is merely a gallery.
-- **Two-dimensional indexing**: rows and columns can encode separate variables, such as condition and time. Make both dimensions explicit and keep an intelligible reading path.
-- **Parallel views**: paired perspectives can connect action and result, as in photographs of a calligraphic hand and brush. Preserve the relation between paired images rather than using them as independent illustrations.
-- **Mute invariants, show differences**: repeated structure should recede enough for change to become salient. Do not remove context that identifies what the varying marks mean.
-- **Comparison within the eyespan**: the source explicitly criticizes its own placement of related maps on preceding pages because it obstructs simultaneous comparison. This is a useful corrective to any rigid one-idea-per-slide policy.
-- **Aggregation warning**: the brain-map example displays group-average differences; it does not show individual overlap or outliers. A persuasive array does not cure an incomplete statistical representation.
+**Compared to what?** Keep the design of a panel constant while changing its data. An index can do work beyond the individual image. Order panels by time, group by category or use position in the array for another measured variable. The reader can compare alternatives directly while the repeated structure recedes.
+
+**One act, two views.** Read the paired photographs of a calligrapher along time and across camera angles. Follow the hand and the forming Kana character in one row and the bend of the brush tip in the other. The pairing connects pressure with line width. A repeated train outline in the railway signal display can be muted for the same reason. The lights carry the differences.
+
+**One object, many records.** Sketches of Dighton Writing Rock differ markedly. Lining them up exposes variation among the observers’ records. Far-reaching historical interpretations based on one uncertain transcription have to answer to that variation.
+
+**When the layout defeats the comparison.** The maps of the birthplaces of 10,086 Chinese poets suggest a southeastward shift over four dynasties in an imperfect record. A map of prefectures with temples of Matsu follows on a different opening. The reader can no longer see those distributions together. Consecutive page numbers alone have failed to establish a comparative field (pp. 74–76).
+
+**Two indexes and two distinct problems.** In the neurometric array, rows distinguish diagnostic groups and columns distinguish frequency bands. Average differences from a reference group leave individual overlap and extreme cases invisible. Independently, dark surrounds produce distracting white bands. Removing the bands can repair the visual separation. It cannot supply the missing distribution. On the facing page, insects and their imitations for fly-fishing fall into pairs on a nearly silent grid.
 
 ### 5. Color and Information
-Source: chapter 5, printed pp. 81–95; supplied Markdown lines 880–1035.
+*Chapter 5, pp. 81–95.*
 
-Tufte distinguishes four functions: **to label** (color as noun), **to measure** (color as quantity), **to represent or imitate reality**, and **to enliven or decorate**. Decide which role a color serves before choosing it.
+A Swiss mountain map uses color in four ways. It **labels** glacier, stone and water, **measures** through contours and darkening, **imitates** rivers and shadows, and **enlivens** the terrain. The four functions can coexist in one field. A large number of hues distinguishable side by side gives little assurance that a reader can remember a long code across the page.
 
-- **Labeling**: distinguish categories consistently. The viewer's ability to remember a palette limits practical use long before the eye's ability to distinguish adjacent samples does.
-- **Measuring**: ordered lightness or another perceptually meaningful progression can communicate amount. Reinforce with contours, values or labels when exact interpretation matters.
-- **Representation**: familiar colors can link a map or image with what it depicts. A convention should help recognition without implying an unmeasured quantity.
-- **Decoration**: color can enliven a display, but its role should not interfere with the informational code. The presence of this category in the source is not a command to make every color carry a number.
-- **Do no harm**: inspect contrasts and interactions in context. A good swatch can become misleading against a different surrounding color.
-- **Hue, saturation, value**: these are different dimensions of appearance. A sequence of hues does not automatically have the perceptual order of a light-to-dark scale.
-- **Rainbow caution**: a rainbow legend can require readers to memorize an arbitrary sequence. Use an ordered scale for ordered data unless a different encoding has a defensible task-specific reason.
-- **Simultaneous contrast**: the same color can look different against different backgrounds; different colors can appear similar. Do not rely on color alone for an essential distinction.
-- **Integrated color annotation**: Byrne's Euclid uses colored geometry in text and diagrams to reduce cross-referencing. The transfer principle is close integration of label and referent, not a mandate to reproduce a historical palette.
+**Eduard Imhof’s cartographic practice, pp. 82 and 90.** Reserve the strongest colors for small areas on quiet ground. Large, adjoining expanses of brilliant color compete. Even neighboring bright tints mixed with white can jar. Muted, grayish or neutral fields give accents room to work. Where two large enclosed colors threaten to split the composition, repeat elements of each across the other. Familiar light colors of sky and shadow offer a starting palette.
+
+**Naming a geometric object.** In Oliver Byrne’s 1847 Euclid a colored, oriented angle or segment in the proof matches the shape in the diagram. The conventional proof of Pythagoras reproduced alongside it requires 63 letter-coded links. Ruari McLean’s objection to Byrne was added complication. For some readers the visible correspondence shortens the search. A further redrawing on p. 87 combines letters and colored shapes. Either cue can serve as the link. The benefit depends on the combined notation remaining easy to follow.
+
+**Measuring.** Hue, saturation and value are distinct dimensions. A sequence of rainbow hues can force repeated consultation of a legend. A light-to-dark progression has a readily perceived order but remains susceptible to simultaneous contrast. An identical tint can change appearance in different surrounds. Different tints can appear alike.
+
+In the ocean chart on p. 91, position locates latitude and longitude. Color distinguishes sea and land, darkening as depth or elevation increases. Numbered contours secure the reading in meters. The fine lines reduce misleading variation within a field and sharpen real distinctions across its edge. The sounding tracks recede into another plane. On p. 94 the same 3% and 7% tints for ground and building become much easier to distinguish with a fine boundary.
+
+**Reinforcement has conditions.** Identify an actual ambiguity and choose a second signal that diminishes it. Thick bands of color obscuring which side of a boundary a place falls on defeat their purpose. A thin edge may have done all that was needed.
+
+**An exploratory use of color dimensions, p. 88.** Two coordinates can position a point while red, green and blue components encode three further variables. Clusters of similar points may emerge. Recovering the three values from a particular color is a harder task. Success with simple clusters leaves that question open.
 
 ### 6. Narratives of Space and Time
-Source: chapter 6, printed pp. 97–121, followed by the epilogue.
+*Chapter 6, pp. 97–119. Separate epilogue, p. 121.*
 
-- **Space-time narratives**: combine where something happens with when and how it changes. A timeline alone can lose geography; a route map alone can lose duration or sequence.
-- **Hold information constant while comparing designs**: the Galileo and satellite examples permit examination of what each notation makes visible. Do not attribute a better impression to design when the redesign quietly changes the data.
-- **Timetables and route maps**: coordinate time, place and identification in a common information surface. Labels should help the user complete an itinerary rather than merely name every available field.
-- **Spatial index**: a route map can index detailed schedules while preserving the geography that an alphabetical list loses. The best index depends on how the reader searches.
-- **Parallel sequences**: align actions, positions and time so the reader can relate simultaneous events. Preserve time intervals and specify whether frames are regularly spaced.
-- **Dance notation**: integrated symbols can record movement through small multiples, close text/figure integration and layered detail. A notation must be taught or already familiar; compactness without decodability is not success.
-- **Text and image together**: the epilogue shows an image functioning within a sentence. Avoid rigid separation of all prose from all figures when integration makes reference immediate.
+Hold the subject steady while comparing ways to show time and place. Find what each representation allows a reader to discover and what it has suppressed.
+
+**Jupiter’s satellites.** Nightly drawings made it possible to ask why lights first taken for fixed stars had changed position relative to Jupiter. A clouded night left a gap in the sequence. Mechanical models later showed the effects of changing vantage point and shadows. Modern diagrams connect positions into continuous paths for Io, Europa, Ganymede and Callisto. One spatial dimension stretched through time makes even a short interval worth inspecting. Quieting the horizontal rules keeps the curves legible. Observations on particular nights and a continuous representation of the orbits carry different kinds of information.
+
+**A journey through a table.** A pocket schedule devotes most of its area to three binary distinctions, New York or New Haven, arrival or departure, weekday or weekend. The 80 times get only 21 percent. In the redesign the numbers run straight down compact columns, with a face designed by Matthew Carter for close setting, Bell Centennial. The exceptions still need places beside the schedule. The typographic problem differs from the service problem. Better setting cannot make the journey faster (pp. 104–105).
+
+**Why a crossing matters.** Charles Ybry’s graphical schedule lets the reader follow a train and inspect the whole service. In the 1932 Swiss example, opposing diagonals meet only at stations. The crossings reveal the constraint of a single track with passing places at stations. A planner considering another train can see where a meeting is possible. The layout makes an operational constraint available for reasoning.
+
+**The price of a strip map.** Following the route itself frees a dimension for other information. In the London–Paris itinerary each strip follows its stretch of road and the compass pointer rotates. Inns and stops remain close to the traveler’s line of interest. What happens if the traveler changes course? The wider territory needed for that choice has disappeared.
+
+**Preserving dance.** Repeating a diagram beside a discussion reduces page turning, yet a network of 22 arbitrary letter links can still make the eye shuttle between text and picture. In the *Cachucha* redrawing, read horizontally for progression and vertically for simultaneous actions of four dancers. A quieter grid allows the paths, poses and timing to cohere. Rameau lets words themselves follow a movement. At the opposite extreme, a large formal vocabulary can occupy a student just in deciphering a short passage. Lincoln Kirstein’s objection concerns the further loss of style and ensemble when attempting to recover a dance from symbols.
+
+The epilogue brings the problem down to a sentence. In Galileo’s 1613 publication, a little drawing of Saturn can take the place of a noun.
 
 ## Worked Example
-The Huygens Saturn illustration combines an orbital scheme with repeated views of Saturn. Earth and Saturn are located in a shared spatial model, while small depictions show appearances from different observing positions. The repeated form makes changing appearance comparable without requiring the reader to remember a sequence of vanished images. Tufte uses this to explain how small multiples can carry many observations while maintaining context. For a new analytical deck, the analogous construction is a clearly indexed array with stable visual frames and explicitly comparable definitions; a guide can highlight panels in turn while the complete array remains available. Do not copy the historical drawing or infer numerical accuracy from its visual elegance.
+**Christiaan Huygens, 1659, p. 67 (PDF 66).** Begin with the inner ellipse, Earth’s annual path around the Sun. Move outward to the larger ellipse along which repeated Saturns show positions in the orbital scheme. The outermost figures change the observer. They are appearances of Saturn through telescopes on Earth.
+
+Now follow the outer sequence. At some positions the ring opens visibly around the disk. Elsewhere it narrows almost to a stroke. Return to the corresponding part of the orbital drawing without losing sight of the sequence. The entire construction contains 32 Saturns and two viewpoints. Counting these as 32 successive telescope views would miss the relation that gives the display its explanatory power. The orbital drawing supplies both the setting and a way to compare appearances.
 
 ## Decision Rules & Judgment
 - If the audience needs to compare alternatives, put the necessary evidence together where it can be read.
-- If a display feels cluttered, first separate layers and reduce intrusive scaffolding; do not assume the data must be deleted.
+- If the grid generates a stronger pattern than the observations, lighten it. Keep the calibration needed to read the trace.
 - If detail provides orientation or exposes exceptions, keep it in an appropriate inspection medium.
 - If small multiples differ in scales or definitions, repair or disclose the mismatch before interpreting their patterns.
 - If a color encodes quantity, provide perceptible ordering and an explicit decoding aid.
 - If two views must be compared, retain their context rather than requiring repeated switching.
-- If projection makes micro-detail unreadable, supply a readable handout or zoomed companion view while maintaining the overview.
+- If the index required for lookup would erase a significant ordering, put the index beside the primary arrangement.
 - If a group summary hides variation that matters to the decision, show that variation or state the limitation.
 
 ## Key Takeaways
@@ -97,4 +119,4 @@ The Huygens Saturn illustration combines an orbital scheme with repeated views o
 2. Layering makes complexity readable.
 3. Small multiples support simultaneous comparison.
 4. Color needs a defined job and contextual testing.
-5. Density must remain usable under the actual viewing conditions.
+5. Keep the context needed for the reader’s next comparison.

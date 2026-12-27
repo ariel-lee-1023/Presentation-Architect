@@ -1,163 +1,150 @@
 # The Non-Designer's Design Book — Robin Williams
-**Format**: Markdown with PDF recovery and selected visual checks | **Pages**: 244 PDF pages | **Sections**: 16 | **Depth**: study
+**Format**: English text and illustrated PDF | **Pages**: 244 PDF pages | **Sections**: 15 numbered chapters and supporting material | **Depth**: study
+**Edition**: Fourth edition, 2015. Add two to the printed page numbers for PDF positions.
 
 ## Mental Model (read first)
-A design becomes easier to repair when its visual relationships can be named. Group what belongs together, connect elements through alignment, repeat meaningful treatments and make intended differences visible. The supplied source is the **fourth edition (2015)** of *The Non-Designer's Design Book*. Its beginner-oriented rules are deliberately forceful. Use them for rapid diagnosis, then test the result against content, audience and medium; they do not replace argument design or detailed typographic judgment.
+
+A heading can appear to introduce the wrong paragraph when the gap below it is larger than the gap above it. A bolder heading may make that false association more emphatic. Name the relationship first. A change in the space between objects can do more for the organization of a page than a change to the objects themselves.
 
 ## Frameworks & Structure
-### 1. Introduction: noticing and naming
-Source: printed pp. 11–13; PDF p. 15.
 
-- **Conscious observation** replaces a vague impression of amateurishness with a specific missing relationship. A named defect can be repaired and checked.
-- **Contrast, Repetition, Alignment, Proximity** are the four basic principles, commonly remembered by their initials. Williams says the principles interact; they are not four isolated decorations to add.
-- **Contrast** distinguishes; **repetition** unifies; **alignment** connects; **proximity** groups. These describe functions that can be implemented with several different visual techniques.
-- A harmonious layout can still communicate the wrong argument. Diagnose the intended message before applying a visual repair.
+### 1. Learning to see a relationship (pp. 11–13)
 
-### 2. Proximity
-Source: printed pp. 15–32; PDF pp. 17–19 and 34, including visual inspection of p. 19.
+The Joshua tree identification story turns on two clues. Four of the six houses in the cul-de-sac already had Joshua trees in front of them. Thirteen years in the house had failed to produce the recognition that a brief encounter with an identification key made possible. The test of a new design term is whether it lets you see what you had been overlooking and say how you could change it.
 
-- **Closeness implies relationship**: place related items near each other so they read as a unit. Separate unrelated groups enough to avoid a false association.
-- **Information before spacing**: determine what belongs together, then represent that relationship spatially. Equal spacing between every object can obscure a meaningful hierarchy.
-- **Reading path**: inspect where the eye begins, what it meets next and how the reader recognizes completion. A cluster should have an intelligible internal order.
-- **Empty space emerges from grouping**: organized gaps are useful structure, not wasted capacity to fill with another icon.
-- **Squint test**: blur the detail mentally or visually and count the major units. Williams suggests investigating too many eye stops, while explicitly saying the number depends on the piece. Do not convert the example into a universal three-to-five-object limit.
-- **Caption ownership**: a heading, image caption or bullet must sit close enough to its content that the association is immediate. Ambiguous proximity can create a factual misreading.
+The four initials in **Contrast, Repetition, Alignment, Proximity** name four effects. Contrast makes a distinction visible. Repetition makes separate occurrences belong together. Alignment connects the separated parts of a page. Proximity makes related items into a unit. A single move can affect several of these at once.
 
-### 3. Alignment
-Source: printed pp. 33–54; PDF p. 56.
+### 2. Proximity (pp. 15–32)
 
-- **Visual connection**: each element should have a reason for its position and a relationship to another element or an organizing axis.
-- **Connection across distance**: items need not touch to feel related. Shared edges or axes can unify separate groups.
-- **Strong alignment**: choose a coherent alignment and repeat it rather than placing each box by eye without a system.
-- **Centering consciously**: Williams encourages beginners to move away from automatic centering, but accepts centered arrangements for a deliberate formal or restrained effect.
-- **Competing alignments**: mixed alignments can make a simple page feel accidental. For complex layouts, distinguish an intentional subordinate alignment from an unexplained inconsistency.
-- **Slide adaptation**: align titles, plots, captions and source notes by roles and relationships. Software snapping alone does not establish that the chosen edge is meaningful.
+Start with the information. Decide whether a person and an organization, a price and an offer, or a heading and the text below it belong together. Bring each group close enough to let the reader take it in as one. Give the gap between groups a different size from the gaps within them. A row of equal spaces implies a succession of equivalent relationships, even where the text says otherwise.
 
-### 4. Repetition
-Source: printed pp. 55–68; PDF p. 70.
+Follow the path from the first thing that catches the eye. Where does the eye stop next? When can it safely stop searching? If it has to make a separate trip to each corner, try combining things before adding a device to steer attention. Look especially for a heading stranded between two blocks, a bullet floating away from its item or unrelated material pressed into a cluster.
 
-- **Repeat a visual vocabulary**: type treatment, colors, shapes, line weight, spatial relations or recurring graphic ideas can tie separate parts together.
-- **From consistency to a system**: strengthen a useful repeated element so readers recognize the same role across pages. A stable section label, data-series color or annotation treatment can reduce relearning.
-- **Series matter**: repetition is particularly important in multi-page work. Judge the sequence as well as isolated compositions.
-- **Do not overwhelm**: repetition can become annoying or consume the focus. A repeated logo, strong rule or accent is not beneficial simply because it is consistent.
-- **Meaning before ornament**: for a deck, prefer repeated treatment that communicates identity, role or navigation. Decorative recurrence can be legitimate, but should earn its visual weight.
+Squint and count how often the eye has to stop. More than three to five stops can be a reason to reconsider which items belong together. The useful count depends on the piece. The resulting white space should have an intelligible shape of its own. Filling it with something unrelated can undo the grouping.
 
-### 5. Contrast
-Source: printed pp. 69–84; PDF p. 86.
+### 3. Alignment (pp. 33–54)
 
-- **Make intended differences perceptible**: near-identical treatments can look like a mistake. Strengthen the relevant difference in size, weight, color, shape, line or space.
-- **Two jobs**: contrast attracts interest and clarifies organization. An attractive focal point that pulls attention away from the intended message defeats the second job.
-- **Role, not arbitrary emphasis**: decide what deserves contrast before making something bolder. Otherwise the most visually forceful item may be the least relevant one.
-- **Actual distinction**: a nominal weight change or two similar hues may be imperceptible at presentation distance. Inspect the rendered result.
-- **Boundary**: Williams's beginner advice favors obvious differences. Fine distinctions can work in an expert analytical display with adequate resolution; the architect must judge the task rather than globally maximizing contrast.
+Distance can separate groups while a common edge ties them to the same design. Pick up the edge of a photograph with the start of a line of type. See where a rule begins and ends in relation to the text. Look right across the page for the connection between the title and a distant name.
 
-### 6. Review of the Four Design Principles
-Source: printed pp. 85–94.
+A flush left or flush right setting makes a distinct edge available. Placing each new item in the middle of its own space can leave a page full of centers that have little to do with each other. Try shifting the whole arrangement away from the center. When the occasion calls for restraint or formality, a conscious centered arrangement can express it. Carry the decision through the whole composition.
 
-- Apply the principles together: proximity identifies groups, alignment gives those groups an order, repetition connects the series and contrast establishes priorities.
-- Make a before/after diagnosis in terms of the reader's work: which association, entry point or distinction became easier?
-- Preserve content constraints. If the user asks for a visual repair without changing words, re-group and restyle first; identify any content problem separately rather than silently rewriting.
-- Do not mistake a checklist score for communication success. A page can satisfy all four principles while omitting necessary evidence.
+A small overhang can look careless. A photograph can come back to the edge of its column or extend decisively beyond it once the column is established. Curves and points can require a slight optical extension to *look* aligned. Judge the appearance of the edge as well as its measurement (also pp. 132, 227).
 
-### 7. Design with Color
-Source: contents and chapter structure, printed pp. 95–112; limited treatment here.
+### 4. Repetition (pp. 55–68)
 
-- The chapter introduces color-wheel relationships including complementary, triadic, split-complementary, analogous and monochromatic arrangements, plus shades, tints and tones.
-- These vocabularies can help create a coherent palette. They do not establish the correct semantic encoding for data.
-- The source distinguishes print and screen color models. Production depends on the target medium; this distillation does not reproduce its software-specific instructions.
-- For an actual chart, category meaning, light/dark contrast and accessibility can outweigh a harmonious color-wheel scheme. This is cross-source synthesis with Cairo, Tufte and Lupton.
-- Warm/cool prominence is discussed as a design tendency. Do not treat hue alone as a universal attention ranking independent of value, saturation, area and context.
+Find a consistency already present. It may be the way headings begin, the weight of a rule, a particular bullet, an interval or a color. Make one such relation strong enough to contribute to the identity of the design. Try turning the inconspicuous one-point rule under a recurring heading into a four-point rule. Compare the whole series of headings again.
 
-### 8. Extra Tips & Tricks
-Source: printed pp. 113–148; medium qualification at PDF p. 150.
+When a list of numbers recurs, a distinctive face or reversed number can give the lists a family resemblance. A repeated motif can draw two distant parts of a single page together and help readers recognize the next page of a series. Stop when the accent begins to overwhelm what it was meant to tie together. Its effectiveness depends on what remains unaccented.
 
-- The applications include identity packages, business cards, letterheads, flyers, newsletters, brochures, postcards, advertisements and résumés. Their transferable contribution is a repeated diagnosis of relationships across practical formats.
-- **Package consistency**: related pieces should share identifiable visual treatment while adapting to their distinct jobs.
-- **Focal point**: give the reader a meaningful entry. A dramatic image or headline should not compete with the actual message.
-- **Match the medium**: the résumé discussion explicitly distinguishes hand delivery, online viewing and printing. The same content may need different layout, size and color decisions.
-- Coverage is selective: individual application examples and their detailed dimensions are not reconstructed here. Print conventions do not automatically transfer to projection.
+### 5. Contrast (pp. 69–84)
 
-### 9. The Essentials of Typography
-Source: printed pp. 151–165; section map reviewed.
+Contrast has two jobs. An interesting difference draws the eye in. The placement and relative strength of differences make the order of the information apparent. Check the second effect whenever the first is successful. The most interesting thing on the page can give the wrong answer to the question of what the page is about.
 
-- The chapter covers spacing after punctuation, quotation marks, apostrophes, dashes, special characters, accents, capitals, underlining, kerning, widows and orphans.
-- Its role is typographic care: use the appropriate mark, maintain consistent conventions and check the actual line breaks. Minor details can disrupt reading when handled carelessly.
-- For deeper diagnosis, load Lupton's treatment of text, script and hierarchy. This reference does not claim to reproduce every punctuation rule or application keystroke.
-- For multilingual work, do not transfer English-language punctuation conventions uncritically.
+A heavy stroke against a fine one, a short wide line above a long narrow column, or a small detail against a great expanse of open space can make a real distinction. Black type and a nearly black brown, or two slightly different heavy rules, can produce a distracting near match. Either make the relationship consistent or give the intended difference room to register. Once the main item has attracted the interested reader, subsidiary information can be much quieter.
 
-### 10. Type (& Life): three relationships
-Source: printed pp. 167–174; PDF pp. 169–172.
+### 6. Putting the four principles together (pp. 85–94)
 
-- **Concordant**: one family and restrained variation produce a calm, unified treatment. Williams explicitly says concord can be desirable; it is not automatically boring or wrong.
-- **Conflicting**: two treatments are similar enough to look accidental but different enough to disturb unity. The repair is to make them deliberately consistent or clearly distinct.
-- **Contrasting**: marked differences can create interest and clarify roles. The distinction should still serve the content.
-- **Diagnostic question**: is the relationship intentionally quiet, accidentally almost-matching, or purposefully different? This is more useful than reflexively adding another typeface.
+On the *Your Attitude Is Your Life* cover, keep the subtitle with the title and the date with the author. Those two groups can be far apart once a common alignment connects them. Repeating the title face and color in the author’s name reinforces a second connection across the intervening space. The treatment of the title against the lighter supporting lines determines how the eye enters the composition.
 
-### 11. Categories of Type
-Source: printed pp. 175–186; PDF pp. 177–184.
+The order of work changes with the problem. The Moonstone Dreamcatchers ad can lose the border and unnecessary labels before deciding which information actually needs space. Placement in a particular publication can change which feature should attract attention first. The two arrangements on p. 93 answer different possibilities for that emphasis.
 
-| Category | Features to notice | Operational caution |
+### 7. Design with Color (pp. 95–112)
+
+#### Choose a relationship
+
+Build the twelve-part wheel from red, yellow and blue. Their mixtures give orange, green and purple. Mixing a primary with an adjacent secondary gives the six intermediate hues.
+
+- Opposite hues are **complements**. Try a principal color and a much smaller accent. Blue and orange are one such pair.
+- Three equidistant points give a **triad**. The primaries form one, the secondaries another.
+- A **split complement** uses a hue with the two neighbors of its opposite. An existing logo color can supply the first point.
+- **Analogous** choices sit next to one another. A sequence taken from a seasonal palette or an image can make a quiet starting combination.
+- Adding white gives a **tint** and black a **shade**. A single hue with its tints and shades gives a **monochromatic** range. Variations of an established company color can supply several values without changing the identity of the piece.
+
+#### Test the pair in place
+
+Different hues can have almost the same tone. In the comparisons on p. 106 the type can disappear on a copier. Increase the difference in lightness. Where a white ornament still gets lost on a pale tint, a little shadow separates the two. If the similar tones are important, try separating the areas and varying their proportions. A small area of a warm color can compete with a much larger area of a cool one. Decide where the eye should go before increasing the warm area.
+
+#### Check the intended output
+
+Four-color process printing combines cyan, magenta, yellow and a key ink, usually black. A screen adds red, green and blue light. Full light from all three produces white. A luminous screen color can fall outside what the inks can reproduce. Plan for RGB on screen and CMYK at the process press. Ask the digital press operator which data the machine expects. Where conversion is necessary, work on the image in RGB and convert at the end. Each round trip can lose information (pp. 110–112).
+
+### 8. Extra Tips & Tricks (pp. 113–148)
+
+The physical form of the piece changes the design problem.
+
+- **Identity across a series, p. 114.** Each booklet of *The Shakespeare Papers* can have a new design because the left band, the face and its position, and the opening spread keep recurring. The band color repeats within a theme. The series has a stable identity and the themes have distinguishable identities of their own.
+- **Cards and stationery, pp. 120, 124.** Remove redundant labels on recognizable contact details. Try the actual information in a vertical and a horizontal format. Brief consultation of a small card permits smaller type than sustained reading. Develop the letterhead, envelope and card together. Allow the letter itself to join the alignment. A single identifying element can carry over to a second sheet.
+- **Flyers, p. 128.** A passerby needs the chief attraction at a glance. A mailed piece for an interested list has room for more. Follow the attraction with subheads specific enough to let a reader decide which detail is worth reading. A small recurrence of the headline face can connect the subheads to the main offer.
+- **Newsletters, p. 132.** Carry the alignment through rules, pictures and column bottoms. When a gray page lacks hierarchy, look for a face with sufficient weight in the family to make a subhead or pull quote unmistakable. Extra space between paragraphs and a first-line indent perform the same separating function. Use one. A paragraph immediately after a heading already has a visible start.
+- **Brochures, pp. 133–136.** Fold a blank sample, mark the panels and open it as a reader would. Check what appears immediately inside the cover. Measure the flaps from left to right on each side. In a fold with a tucked panel, that panel needs to be narrower. Equal thirds can spoil the fold, and material too close to a crease can disappear.
+- **Direct mail, p. 140.** A bargain and an exclusive offer call for different first impressions. A polished expensive surface can work against an impression of economy. Compare the ink with the stock as well as with the other inks. Open space is part of that contrast.
+- **Small ads, p. 144.** Judge the ad against its neighbors on the page. White space can make a graceful headline stand out among heavy, crowded ones. On coarse absorbent paper ink spreads. Check fine strokes and delicate serifs. Reversed type can fill in around the letters. If necessary, use sturdier forms, slightly larger and heavier.
+- **Résumés, p. 148.** Keep dates in the same relation to each entry and attach each heading closely to its material. A spare contrast can fit a conservative field. Check how the page will be handed over, displayed online or printed by the recipient. Content expectations depend on the field.
+
+### 9. The Essentials of Typography (pp. 151–166)
+
+For the English setting here, use one space after punctuation. Check actual opening and closing quotation marks. In many faces their shapes suggest sixes and nines. An apostrophe has the closing shape. In American usage periods and commas go inside quotation marks. The British convention differs. Inspect accented letters and special characters in the selected font, especially where automatic substitution has supplied a mark.
+
+Use a hyphen within an appropriate compound or to break a word, an en dash for a range and an em dash for an abrupt break. In this setting the em dash runs closed. Add only a little space if the adjacent forms collide. Match punctuation that immediately follows a styled word to that styling.
+
+Compare the profiles of words in mixed case with a block of capitals. Extended capitals lose the varied top contour. In print, italic can carry the emphasis once indicated to a typesetter by an underline. Inspect conspicuous gaps between pairs of letters at display size. Adjust them by eye for an even impression.
+
+Watch the last line of a paragraph. A few characters, worse still the fragment of a hyphenated word, can leave a weak ending. An entire last line can also end up alone at the top of the next column or page. The labels *widow* and *orphan* can trade places. Identify which break needs repair. Adjust the setting or the margin slightly, or alter a word or two **where authorized to edit** (p. 164). Keep text clear of the edges of a box.
+
+### 10. Type (& Life) (pp. 167–174)
+
+**Concord** can be a satisfying destination. One family with modest changes of size and style can give a page quiet formality. **Conflict** occurs when a second face almost matches the first and the small departure disturbs the unity. Look for the features the faces share. **Contrast** establishes a purposeful difference. The same passage from *Macbeth* takes on different emphasis depending on whether the change of face looks inadvertent or gives a phrase a distinct voice.
+
+### 11. Categories of Type (pp. 175–186)
+
+Start with a curved letter. A line through the thinnest parts reveals the stress. Inspect the ends of the strokes, the angle and shape of the serifs and the degree of change in stroke thickness.
+
+| Group | Features to look for | Practical consequence |
 |---|---|---|
-| Oldstyle | Bracketed, often angled serifs; moderate stroke transition; diagonal stress | Williams favors it for extensive body text; this is guidance, not universal proof of superiority. |
-| Modern | Strong thick/thin transitions, thin horizontal serifs and vertical stress | Delicate strokes can struggle at small sizes or poor reproduction. |
-| Slab serif | Heavy horizontal serifs and often modest stroke contrast | Assess overall darkness and texture, not just the presence of serifs. |
-| Sans serif | No serifs; many examples have relatively uniform strokes | The source explicitly notes exceptions such as Optima; the category is not formally uniform. |
-| Script | Forms associated with handwriting, brushes or calligraphy | Highly ornamental scripts rarely suit long blocks or all-capitals setting. |
-| Decorative | Distinctive display forms and strong associations | Use for a deliberate expressive role, with limits on sustained reading. |
+| Oldstyle | Angled, bracketed lowercase serifs, moderate stroke change and diagonal stress | The relatively unobtrusive forms suit extended reading. |
+| Modern | Fine horizontal serifs, vertical stress and extreme thick and thin | A striking large display can produce a dazzling fence of heavy strokes in long text as the thin strokes recede. |
+| Slab serif | Heavy horizontal serifs, often little stroke change | Thickening the whole form carries the cross strokes as well as the uprights. Compare Clarendon with the modern faces. |
+| Sans serif | No serifs, often nearly uniform stroke weight | Optima has stroke modulation and stress. It shares features with serif and sans designs, which complicates its pairing. |
+| Script | Pen, brush or hand-printed forms, joined or separate | Ornate scripts can be striking very large. Avoid lengthy settings and whole words in ornamental capitals. |
+| Decorative | A recognizable display effect | Explore what the face suggests in context. The distinctive character that makes a short setting appealing can exhaust the reader over a page. |
 
-The source acknowledges that some faces do not fit neatly into six groups. The categories teach observation; they are not a complete taxonomy of all writing systems or contemporary fonts.
+The six groups are a way to train observation. Some faces resist neat classification. Collect specimens and subdivide them by features such as tall descenders with small x-heights or the difference between hand printing and a connected script.
 
-### 12. Type Contrasts
-Source: printed pp. 187–218; PDF pp. 189, 194, 198–199, 202, 206 and 210.
+### 12. Type Contrasts (pp. 187–218)
 
-1. **Size**: make a meaningful distinction rather than an almost invisible increment. Set the primary role first and judge the subordinate relation.
-2. **Weight**: stronger stroke contrast can establish focus. Williams advises pronounced differences for beginners; inspect the available family and rendered result.
-3. **Structure**: different construction, such as stroke transition and serif treatment, can differentiate families. Williams strongly advises choosing different categories rather than pairing close relatives.
-4. **Form**: capitals/lowercase and roman/italic can differ in shape while retaining a family relationship. Form is not the same as structural category.
-5. **Direction**: text blocks and their orientation can create contrast. Slant text only for an articulable reason, not to occupy an empty corner.
-6. **Color**: hue and the tonal texture of text can affect prominence. Read the combined field, including weight and occupied area.
+1. **Size.** A tiny line in the middle of a large, otherwise empty page can attract the first look. What counts is the relation to the field.
+2. **Weight.** Regular against semibold may leave the intended contrast weak. Try light against a genuinely heavy member of the family. The thickness of strokes can change the organization of a page without a new layout.
+3. **Structure.** For contrasting families, choose from different categories. Two serif faces can qualify, for example an oldstyle against a slab, but reinforce their differences. Avoid two oldstyles or two scripts together. Pairing two sans faces is particularly difficult. Even the rare modulated alternative is risky. Explore the light, black, extended and compressed members of one family instead (pp. 196–199).
+4. **Form.** A capital G and its lowercase g can share construction while having very different shapes. Roman and italic can do the same. A script with an italic may repeat the very quality that needed contrast.
+5. **Direction.** A horizontal headline crossing a spread can oppose tall narrow columns while every line remains level. Use a slant only for a reason you can articulate, such as forward motion in a boat race announcement.
+6. **Color.** Black text on white already has color in the typographer’s sense. Look at the areas of gray formed by weight, shape, x-height, counters and the spaces between letters, lines and words. Label several settings of the same text, vary one feature and compare them on paper or on screen according to their destination (pp. 208–213).
 
-Combine contrasts deliberately. Williams's prohibition against mixing typefaces from the same category is a strong teaching heuristic. Lupton permits more contextual pairings; do not silently attribute that flexibility to Williams or present her prohibition as an invariant law.
+Combine the contrasts. The difference between two serif constructions can become clearer when one is large and upright and the other small and italic. To study shape alone, trace a word from a magazine and find another that contrasts with it without regard to what the words mean (p. 218).
 
-### 13–16. Practice and supporting material
-Source: *Does it Make Sense?*, *Answers & Suggestions*, *Typefaces in this Book* and *Back matter*, as identified in the contents.
+### 13–15. Practice, answers and specimen identification (pp. 219–234)
 
-These sections support practice, quiz feedback, specimen identification and further use. Their value is repeated conscious comparison until diagnosis becomes fluent. They do not introduce another global design principle. Individual quiz answers, the typeface catalog and promotional/back matter are intentionally omitted. Current font availability and prices are not established by the book's historical suggestions.
+**13.** Pick the intended first sight before laying out a page. Group the information, find a strong edge, reinforce a repetition and check the strength of the contrasts unless the whole effect is deliberately concordant. Keep the size of a weak advertisement fixed. Trace its outline and move the parts around inside it. In the birthday invitation on p. 222 look for competing attractions and the missing alignment.
+
+**14.** Compare a repair with the reasons given in the answers. In the résumé quiz the enclosing border costs space and the extra returns above and below each heading detach it from its entries. Remove the border and the double returns. Add the extra space *above* the heading. In the wide columns of the separate illustration on p. 47, justification works only because the measure accommodates the type size without opening big word gaps (answers, pp. 223, 227).
+
+**15.** The specimen list counts styles separately. Use its page numbers to recover the setting. The body is Arno Pro Light at 11.3 points on 14.25 points of leading, the chapter titles Archer Medium at 36 on 30, and the captions Transat Text Standard at 9.5 on 11.5 (p. 229). The mini-glossary on p. 235 distinguishes the baseline from the body text and a list marker from an ornamental dingbat.
+
+## Worked Example
+
+### Where does a reader finish a business card? (pp. 16–17, PDF 18–19)
+
+The first Sock and Buskin card puts Ambrosia Sidney at upper left and the telephone number at upper right. The street and town occupy separate bottom corners. The organization alone sits bold in the middle. That gives a probable place to start, followed by four separate searches. After the lower right corner the reader may still need to check the others. Making the person’s name bold as well creates two bids for the first glance.
+
+The repair puts the organization and the person together, then the street, town and telephone together below. Space separates identity from contact details. A centered treatment still works. The decisive change is that the reader can now finish the first group, move to the second and tell when the search is over.
 
 ## Decision Rules & Judgment
-- If a page feels scattered, map content relationships and repair proximity first.
-- If groups feel disconnected, establish a meaningful shared alignment.
-- If the series feels incoherent, repeat role treatments rather than adding more decoration.
-- If two styles look accidentally similar, unify them or make their different roles perceptible.
-- If contrast pulls attention to the wrong item, change the hierarchy rather than increasing overall loudness.
-- If the user prohibits rewriting, keep wording intact and identify content defects separately.
-- If a subtle or complex design violates a beginner heuristic, evaluate the reader's actual task before enforcing the rule.
-- If a repaired slide remains irrelevant, revisit its function in the argument.
+
+- When a label could attach to either block, change the gaps before changing the face.
+- For material that must remain separated, look for a shared edge or a recurring treatment that will connect it across the distance.
+- When everything calls for attention, decide what should be seen first and reduce the competition. Check what the same piece will sit beside.
+- When two typefaces clash, identify similarities in their construction and form. Choose concord or increase the differences on more than one dimension.
+- For a production fault, reproduce the relevant condition. Fold the sheet, inspect the reverse lettering on its stock or compare the settings at their destination.
 
 ## Key Takeaways
-1. Name the missing relationship before repairing appearance.
-2. Proximity groups; alignment connects; repetition unifies; contrast distinguishes.
-3. The four principles work together.
-4. Deliberate concord can be effective; accidental near-matching produces conflict.
-5. Rapid visual repair does not replace substantive communication design.
 
-## Key Concepts
-**Visual unit** is a perceived group, not necessarily a box. **Alignment** connects separated elements. **Repetition** gives a series continuity. **Contrast** expresses a real distinction. **Concord** can be intentional; **conflict** is unresolved similarity. **Structure** and **form** are different dimensions of type. The four principles are quick repair tools, not substitutes for evidence or narrative architecture.
-
-## Worked Examples
-### Grouping a business card
-Source: printed p. 17, PDF p. 19, visually inspected.
-
-The card places an organization and person's name together, with address and telephone grouped separately below. The content becomes easier to parse because the spatial groupings reveal identity and contact information. The key change is relational: the reader can tell where to start and which items belong together. This does not require a new illustration or deleting information.
-
-### Repairing a slide under a no-rewrite constraint — architect application
-A slide has a title, three service descriptions, three icons and a footer scattered at equal distances. First map each icon to its description. Group each pair, align the three groups on shared edges, repeat spacing and label treatment, and give the actual title a distinct role. Preserve the wording. If the three services do not support the deck's claim, report that argument problem separately; a better arrangement cannot supply a missing premise.
-
-## Connections
-- [Thinking with Type](reference-lupton-thinking-with-type.md) adds deeper and sometimes less categorical typographic judgment.
-- [Grid Systems](reference-muller-brockmann-grid-systems.md) turns a successful local arrangement into repeatable spatial architecture.
-- [slide:ology](reference-duarte-slideology.md) connects a slide's form with the idea it must make visible.
-- [Envisioning Information](reference-tufte-envisioning-information.md) supplies a counterweight when strong contrast or repeated decoration overwhelms fine-grained evidence.
-
-## Limitations & When NOT to Use
-This is a selective, operational treatment of the fourth edition. Color, punctuation and the application gallery receive compressed coverage; their detailed examples are not independently reconstructed. The forceful rules are teaching devices for beginners, predominantly in Latin typography and printed materials. Use them to diagnose a relationship, then validate it under the actual viewing conditions. Do not infer a mandatory font count, a ban on all centering, a universal number of groups, or the sufficiency of graphic polish for a weak argument.
+A reader should be able to see where to start, what travels together and when the search is complete. A bold difference, a quiet agreement and a generous gap can each do a precise job. The point of learning their names is to be able to see which relationship needs changing.

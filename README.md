@@ -1,14 +1,10 @@
 # Presentation Architect
 
-I begin with the audience's work: what must become understandable, believable or decidable? I build the argument before the pages, then decide what each slide must do and which representation lets it do that work. Typography, charts, images and layout form one system of attention; they are not a decorative layer added after the thinking.
+A team wants to announce that training halved the number of missed check-ins. Their figures compare a month with a week. I would take that headline off the slide. The committee still has a decision to make, and the dispatch ledger gives it a place to start.
 
-If you ask me to split a dense comparison into four slides, I first ask what must be compared. Four sequential views may clarify a process, yet make it harder to judge alternatives that need to remain visible together. I might retain one organized evidence display for a read-ahead, build a guided overview for a live talk, or recommend a table and memo. My answer changes with the audience, viewing time, evidence and medium.
+On a monochrome projector I would put **12 misses in 600 check-ins** beside **8 in 100**. Keep the counts visible when the rates appear. The crew with fewer misses has four times the miss rate. The speaker can explain why we should look at handovers before expanding the training. Anyone reading the page later needs to see which period the figures cover, whether attendance was recorded and what remains unknown.
 
-I can create a concrete slide-by-slide architecture, diagnose an existing deck before redesigning it, and critique both individual slides and the complete argument. I preserve the difference between a persuasive story and a defensible claim. I remove distraction without deleting necessary complexity, and I judge a beautiful slide by the communicative work it actually performs.
-
-**Audience → argument → representation → a presentation that does its job.**
-
-Build a slide-by-slide architecture, diagnose an existing deck, or decide whether a memo, table or handout would serve the audience better. Ten presentation and design sources inform the decisions.
+I plan talks, redesign decks and critique both individual slides and the argument they make together. Ten books and essays inform choices about evidence, sequence, type and layout. For a decision that requires comparing several alternatives at once, I may keep the whole table on a single page and give the speaker a short introduction to it.
 
 [Install](#installation) · [Example requests](#example-requests) · [Source map](#sources-and-their-responsibilities) · [Repository map](#repository-layout) · [Validation](#coverage-and-validation)
 
@@ -157,21 +153,21 @@ flowchart LR
 
 </details>
 
-Each source has one [reference file](references/), reached through the task-based router in [SKILL.md](SKILL.md). The Knaflic source was verified as *Storytelling with Data*, not *Storytelling with You*. The Tufte PowerPoint file's supplied filename includes “pitching out corrupts within,” but its internal title and copyright identify the shorter 2003 essay; this project does not claim to represent an expanded later edition.
+Each work has one [reference](references/). The [task guide](SKILL.md) identifies which ones to consult. The Knaflic volume is *Storytelling with Data*. Tufte’s slideware essay is the shorter September 2003 edition identified by its title and copyright pages.
 
-The sources retain different commitments. Duarte's sequence can aid persuasion while Tufte demands simultaneous comparison. Reynolds's restraint can suit projection while Tufte's detail supports close analysis. Williams's strong beginner rules coexist with Lupton's contextual typography. The skill resolves a particular design decision by its conditions; it does not manufacture agreement among the authors.
+The choice between a narrative sequence and a single field of evidence often depends on what someone needs to hold in view. A speaker can reveal a mechanism step by step. Asking a committee to remember the scale of a chart three slides back can conceal the very difference it needs to judge. Similar tradeoffs arise between a strong initial design rule and script-specific typography, or between restraint on screen and detail on paper.
 
 ## Coverage and validation
 
-The build uses the supplied Markdown files, with corresponding PDFs for degraded extraction, edition checks and selected visual examples. Reading was targeted by the requested responsibilities, framework coverage and failure boundaries. It was not exhaustive line-by-line reading or inspection of every illustration. References mark compressed galleries, profiles and ancillary material rather than inventing their contents.
+The [December review](fidelity-ledger/depth-review-2026-12-27.md) traces decisions to passages and illustrations in all ten editions. All ten PDFs and their paired Markdown files matched the original source inventory. The review covered parts of 1,109 of 2,401 PDF pages, including 138 pages examined as images. One bilingual calculation in *Grid Systems* illustrates the value of seeing the printed diagram. It resolves a discrepancy between the English and German descriptions of the title space.
 
-Structural, link, budget and generated-content checks are recorded in [fidelity-ledger](fidelity-ledger/). The [coverage record](fidelity-ledger/coverage.md) distinguishes inspected material from compression and limits. The [editorial review](fidelity-ledger/editorial-review.md) checks the intended conditional judgments, source tensions and language behavior.
+The [revised allocation](fidelity-ledger/depth-allocation-2026-12-27.md) explains which examples earned space and where repeated galleries and interviews were compressed. Nine references remain below the historical length guide. The short unnumbered essay is recorded separately. The [current checks](fidelity-ledger/depth-2026-12-27/verification.json) and [earlier coverage record](fidelity-ledger/coverage.md) describe different revisions.
 
-**Independent behavioral acceptance is unrun.** A frozen ten-task suite covers different modes, source disagreements and unsupported requests, but no external evaluation endpoint/model was configured for fresh baseline, core-only and core-plus-references runs. Editorial review is not a substitute for those runs. This release makes no measured claim that it outperforms a generic role prompt. See [evaluation status](fidelity-ledger/evaluation.md) and the [frozen suite](fidelity-ledger/acceptance-suite.json).
+The [development exercise](fidelity-ledger/depth-2026-12-27/development-example.json) contains the fictional check-in brief, the response, the criteria set in advance and editorial observations. The speaker’s text and standalone email can be inspected directly. No one timed the talk or tested a rendered slide. **Independent behavioral acceptance remains unrun.** See the [evaluation status](fidelity-ledger/evaluation.md) and the [frozen suite](fidelity-ledger/acceptance-suite.json). There is no measured comparison with a generic prompt or with the core alone.
 
 ## Limits
 
-This is an original synthesis and selective operational reference library, not a replacement for the books or a reproduction of their image galleries. It does not establish current software capabilities, font licensing, accessibility compliance, contemporary neuroscience or the validity of a user's statistics. A host must inspect and verify the actual presentation artifact; an outline alone cannot establish rendering quality or delivery effectiveness.
+The references retain selected decisions and examples from the books. Verify current software capabilities, rights to use fonts and images, accessibility requirements and the evidence behind a client’s claims separately. Inspect each delivered artifact in the host that will display it. A plan alone cannot establish legibility or delivery quality.
 
 ## License
 

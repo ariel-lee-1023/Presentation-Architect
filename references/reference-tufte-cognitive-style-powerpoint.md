@@ -1,91 +1,127 @@
 # The Cognitive Style of PowerPoint — Edward R. Tufte
-**Format**: PDF recovery with visual inspection | **Pages**: 28 | **Sections**: 9 major argumentative blocks | **Depth**: study
+**Format**: Illustrated essay in English | **Pages**: 28 PDF pages | **Sections**: Nine reading groups in an unchaptered essay | **Depth**: study
 
-**Edition boundary:** The supplied filename includes “pitching out corrupts within,” but the actual title/copyright page identifies The Cognitive Style of PowerPoint, September 2003, copyright 2003. This reference covers that 28-page essay, not an assumed later expanded edition.
+**Edition**: Graphics Press, September 2003, including the postscript. The title and date on p. 1 identify this text independently of the subtitle associated with later editions.
 
 ## Mental Model (read first)
-A medium can distort reasoning when its defaults reward thin fragments, arbitrary hierarchy and presenter control over inspectable evidence. Tufte asks whether slideware is imposing its structure on the argument and whether another artifact would let the audience reason better. This is an adversarial critique of a practiced cognitive style, not a neutral slide-design manual. Its strong opposition to conventional PowerPoint must remain visible even when Presentation Architect chooses to use slides under different conditions.
+A speaker’s outline is a remarkably poor substitute for the audience’s evidence. When a software template chooses what fits, which words disappear, what looks important and how soon a viewer must turn the page, it can change the argument. Serious analysis belongs in a form that lets the audience question it, compare the alternatives and return to the details. For much of that work the remedy is to abandon the standard PowerPoint presentation.
+
+The target here is the widely practiced cognitive style of slideware. The historical comparisons concern the presentations, templates and textbooks available to the 2003 essay.
 
 ## Frameworks & Structure
 ### 1. The cognitive style — examine what the format makes easy
-Source: PDF pp. 3–4.
+*Pages 3–4.*
 
-- **Presenter convenience versus audience understanding**: an outline can help the speaker while making the audience reconstruct missing reasoning. Evaluate the cost shifted to the listener, not only the ease of production.
-- **Cognitive style**: the recurring package includes shortened evidence, low spatial resolution, deep single-path hierarchy, fragmentation into slides, rapid temporal sequence, conspicuous decoration and a sales-pitch orientation.
-- **Format as an active influence**: the essay rejects “it is only a tool” as a sufficient defense. Defaults and institutional habits can encourage particular kinds of work while the presenter remains responsible for the result.
-- **Diagnostic question**: would the claim, evidence or qualification change if the same subject were explained in sentences, an annotated table or a high-resolution diagram? If yes, inspect whether the change is an analytical improvement or merely a convenience for the format.
+At IBM, Louis Gerstner turned off an overhead projector during the second transparency and invited a discussion of the mainframe business. A ritual designed for the orderly delivery of information had been standing in the way of an exchange. A series of projected lists already existed before the personal computer. Software made the practice remarkably convenient.
+
+Organizing a speaker’s thoughts, retrieving images and distributing a file are genuine conveniences. The costs fall elsewhere. A hierarchy that fits every subject forces unrelated kinds of evidence into a single path. A small field encourages phrases, omitted qualifications and multiple screens for one line of reasoning. A fast, linear sequence gives the speaker control over which parts can be seen together. Decoration and repeated branding spend some of the remaining space on the presenter.
+
+The effects reinforce one another. When the audience has little to look at, added visual excitement offers an apparent remedy. The excitement takes away more room from the subject. In the end even a technical briefing can feel like a sales pitch.
 
 ### 2. Extremely Low Resolution of PowerPoint
-Source: PDF pp. 4–5.
+*Pages 4–5 and 12.*
 
-- **Low resolution as analytical loss**: constraints can promote slogans, imprecise phrases and evidence too thin to evaluate. Do not shorten a true statement until it becomes false simply to fit a large-font box.
-- **Spatial comparison versus temporal sequence**: successive slides require memory to carry prior evidence. Place relevant alternatives adjacent when comparison is the fundamental task.
-- **Information density comparisons**: Tufte contrasts the small data matrices in presentation textbooks with richer published graphics. These are historical observations from his sample, not measurements of every modern deck or a universal density target.
-- **No density quota**: the lesson is to retain the evidence needed for reasoning. Maximizing counts without readability or relevance is not the conclusion to draw.
+A slogan about correlation can omit the very distinction a statistics lecture needs. Covariation can be a clue to causation and still fall short of establishing it. A true qualification that will not fit the allotted box is a reason to question the box.
+
+**What could the visual channel carry?** Readers routinely navigate a map, find a score in a crowded sports page or inspect a financial table while the same information would take a long time to recite. Projecting a few phrases reverses that advantage. The audience finishes the line and waits for the speaker, then must remember it when related evidence finally appears. The amount of detail and the difficulty of reading are separate questions. Additional context may make a comparison easier.
+
+Keep the denominators straight in the historical samples.
+
+| Material | Unit measured | Median |
+|---|---|---|
+| 217 statistical graphics in 28 PowerPoint books, 1997–2003 | Entries in the graphic’s data matrix | 12 |
+| 39 tables in the 28 books, p. 20 | Numbers per table | 12 |
+| 654 text slides in the 28 books | Words per slide | 15 |
+| 1,460 text slides in 189 reports located online, March 2003 | Words per slide | 40 |
+| 26 text slides in three Boeing reports on Columbia | Words per slide | 97 |
+
+The fact that the Boeing text slides contained many more words than the textbook slides did little to protect their argument. Count what the format permits a reader to examine, then look at how the evidence is organized.
 
 ### 3. Bullet Outlines Dilute Thought
-Source: PDF pp. 5–6.
+*Pages 5–6. Five-year plan and alternative models from Gordon Shaw, Robert Brown and Philip Bromiley on business planning.*
 
-- **Unspecified relationships**: a list may indicate order, priority or membership while leaving causal and logical relations unstated. A neatly aligned list can therefore conceal incompatible explanations.
-- **Generic action language**: slogans such as improving quality or increasing share omit who acts, how, where and when. Replace them with explicit propositions and support.
-- **Alternative causal structures**: market share, profit and new-product development can be linked in several directions. Listing the three goals does not establish which mechanism is proposed. Draw the mechanism and label assumptions where it matters.
-- **Full sentences**: subjects and verbs expose commitments that fragments obscure. Several connected sentences can make the rationale inspectable.
-- **Beyond prose**: use annotated diagrams, equations, tables, images and multivariate evidence when they make the reasoning clearer. The critique is not a demand to replace all visuals with paragraphs.
-- **Bounded role for bullets**: the essay permits occasional useful outlines. Lists work for genuinely parallel items; they should not pretend to demonstrate a relationship they omit.
+A list can suggest a sequence, an order of importance or membership in a set. Which relation does it express here? A set of goals can hide opposed accounts of how to achieve them. Even supplying numbers does little to resolve the ambiguity.
+
+Consider a plan to increase market share by 25%, raise profits by 30% and bring new products to market at a rate of ten a year. All three of these stories fit.
+
+1. Better marketing expands share. Economies of scale raise profits, which then finance development.
+2. Developing new products increases share and profits together.
+3. A windfall profit funds advertising and product development, which may buy market share.
+
+The cash available at the beginning of the third story arrives only near the end of the first. The same list conceals even these simple differences. Feedback and simultaneous effects make the problem worse.
+
+An outline has occasional uses. For a plan, give the action a subject and a verb. Who will introduce the products, by what process, when and where? Connected sentences can disclose the assumptions between the points. Annotated diagrams, drawings of causal models, equations and multivariate evidence can carry relations that the outline cannot.
 
 ### 4. Engineering analysis and the Columbia presentations
-Source: PDF pp. 7–10; the annotated slide spans pp. 8–9, visually checked.
+*Pages 7–11. Boeing briefings, Tufte’s annotations and extracts from the Columbia Accident Investigation Board are distinct sources within the case.*
 
-- **Headline versus evidence**: the examined headline conveys reassurance, while lower-level text reveals major limits in applicability of the test data. The title must not outrun or contradict the evidence underneath it.
-- **Hierarchy can hide the decisive qualification**: a warning about flight conditions outside the test database appears low in a multi-level outline. Give decision-changing uncertainty prominence proportional to its consequence.
-- **Ambiguous quantitative language**: repeated uses of “significant” refer to different things and do not necessarily mean statistical significance. Specify magnitude, mechanism and uncertainty rather than relying on reassuring adjectives.
-- **Units and notation**: inconsistent notation and poorly set scientific quantities can undermine interpretation. Normalize units, show the relevant reference range and retain the conditions under which a model is valid.
-- **Separation of words and numbers**: data without accompanying analysis and conclusions without visible data force the reader to infer connections. Place the qualification next to the claim it limits.
-- **Organizational filtering**: Tufte links visual hierarchy with how information was filtered upward through management. The communication artifact and institutional process can reinforce each other.
-- **Causal restraint**: this is Tufte's critique of one aspect of a complex accident investigation. Do not claim PowerPoint alone caused the disaster or use the book as a substitute for aerospace engineering evidence.
+The decision during flight was whether possible wing damage warranted further investigation. The analytical chain begins with the debris and its impact, asks where it hit and how vulnerable that location was, then considers the danger under re-entry heating. Uncertainty in the evidence remains relevant all the way through.
+
+Three rapid reports separated quantitative displays from interpretation. Of 14 slides carrying quantitative data, 12 lacked an accompanying analysis. On text slides, four to six levels of hierarchy started over with each new screen. Ordering, indentation, bullet shape, bullet size and type size repeatedly signaled rank. Where does a complete engineering argument happen to break at exactly those boundaries?
+
+**The investigation board’s account, pp. 10–11.** A request for better imagery did not appear on a slide. An analysis communicated as incomplete and uncertain could be received as rigorous and quantitative. Further condensation into an informal verbal briefing removed assumptions and uncertainties. The board also encountered briefing slides presented in place of technical papers. Its concern extended beyond one striking example of bad typography.
+
+**The communication failure.** A graphic hierarchy can reinforce filtering in an organizational hierarchy. Visually subordinate evidence is particularly vulnerable when the next manager summarizes from the most conspicuous material. Substantive failures in engineering analysis also enter the case. The visual diagnosis does not settle the physical question.
+
+The earlier recollection by Richard Feynman on p. 11 concerns the Challenger inquiry. It gives a separate historical instance of the briefing habit.
 
 ### 5. Presentation metaphors and rhetorical compression
-Source: PDF p. 13; Gettysburg parody pp. 14–15.
+*Pages 13–15 and 27.*
 
-- **Good teaching as an alternative metaphor**: explanation, questions, reasoning and evidence offer a different model from a hierarchical sales pitch. The audience should be able to inquire, not merely follow a controlled sequence.
-- **Pitching and analysis differ**: an artifact optimized for adoption can obscure objections and uncertainty if the presenter treats them as interruptions. Technical and research communication must preserve them as part of the argument.
-- **The Gettysburg parody**: Peter Norvig's transformation of a speech into generic template slides illustrates loss of continuity, meaning and rhetorical force. It is a parody, not historical evidence that Lincoln used slides.
-- **Typography cannot restore omitted relations**: larger titles and cleaner bullets do not fix meaning lost through fragmentation. Repair the argumentative form first.
+The combination of deeply nested programming logic and commercial advocacy suits a software corporation. Why should it govern an explanation of public health, a classroom exercise or a commemoration?
+
+**Teaching.** The authority of a good teacher comes from explaining, supplying evidence, discovering things and taking questions. A child can spend a week making a few slides with little more than a paragraph of language among them. An illustrated essay would require the child to sustain an explanation.
+
+**Peter Norvig’s Gettysburg parody.** A reference to the founding of a nation becomes a bar chart at minus 87 years. The agenda and success factors interrupt the address. The resulting speech has a recognizable organizational apparatus even as it loses its continuity and force. The government exploration map at the end of the postscript is a separate, actual presentation. Its placement of Earth at the center invites a joke about cosmology. The two artifacts have different evidentiary status.
 
 ### 6. Templates and statistical evidence
-Source: PDF pp. 16–21, especially the table comparison on p. 20.
+*Pages 16–21. Relative survival estimates after Hermann Brenner, a Harvard School of Public Health stylesheet and John Graunt’s table.*
 
-- **Evidence versus scaffolding**: generic chart frames, branding and decoration can occupy space needed for substantive comparisons. Audit the visible area according to what helps an inference.
-- **Dense tables can be good**: a well-organized table allows exact lookup and many comparisons. Splitting it into tiny separate tables can destroy its chief function.
-- **Pairwise comparison argument**: a table with n cells permits n(n−1)/2 possible pairs, although not all are relevant. Fragmenting it into separate slides removes many simultaneously available comparisons. This is a conceptual illustration of lost access, not a claim that viewers actually inspect every pair.
-- **Units, labels and sources**: retain them beside the values. A minimal table lacking these is not an improvement over a denser one that supports interpretation.
-- **Handout as primary evidence surface**: when the room cannot inspect the full table on a screen, distribute a legible version and guide the comparison there.
+**Three treatments of one table.** For 24 cancer sites, the first display places historical relative survival estimates and their standard errors together for 5, 10, 15 and 20 years. A row gives the trajectory. A column permits comparison at a given duration. Alongside each estimate is a measure of uncertainty.
+
+Six template slides break that structure into groups. A reader must decode changing legends, chart forms and scales before comparing across panels. The set uses 2.9 times the area of the table. A table-graphic on p. 18 restores a shared field and links the rounded estimates with lines, bringing out the gradients over time. The original table remains preferable for analytical reading because it retains the standard errors as well as the comparative arrangement.
+
+**A small table can be badly designed.** The sample stylesheet allocates a dozen numbers to a slide. The numbers lack units and sources, labels identify little and alignment impedes reading. In the adjacent newspaper weather table, locations and days organize far more entries. The practical question is how the reader can compare them.
+
+**What is lost by partitioning?** In Graunt’s 1662 *Bills of Mortality*, time and cause of death can be examined together. The 1,855 counts allow 1,855 × 1,854 / 2 = 1,719,585 possible pairs. Under a twelve-number limit, 155 full small tables could offer at most 155 × 66 = 10,230 pairs within individual displays, about six per thousand of the original possibilities.
+
+The value of particular pairs varies enormously. A loss that matters is the chance to follow a pattern across many years. Hand everyone the table and that choice stays with the reader. The calculation concerns available comparisons, independent of how many anyone actually makes.
 
 ### 7. Creeping PowerPoint
-Source: PDF p. 22.
+*Pages 22–23.*
 
-- **Slides do not automatically become reports**: printing or emailing a slide deck can preserve all its gaps while removing the speaker. A thick stack can remain analytically thin.
-- **Standalone integrity**: a reading artifact needs enough explanation, qualification and navigation to be understood independently. Reconstruct the report if the slide structure prevents this.
-- **Electronic viewing is not automatically live presentation**: a user reading a file controls pace and may need search or simultaneous comparison. Design for that mode instead of reproducing the constraints of a timed projection.
+Distributing the talk as a printout removes the voice that may have rescued an abrupt transition. Neither a thick stack of paper nor a sequence of posted screens restores the relations missing from the slides. Use the capacity of the page to write a report.
+
+A short exposure can serve flash-card drill. For explanation, links and comparisons, a succession of disappearing images imposes a very different cost. A line-by-line build can be worse. The audience waits through each reveal and recitation, with little control over the pace. Place several related images in one field and the reader can select, sort, return to an earlier detail and compare directly.
+
+**The seven-item objection.** George Miller’s work on limits of memory offers no seven-item design rule for a display. Recalling unrelated items under experimental conditions and inspecting meaningful relations in a visible context are different tasks. Context is itself one way of extending the reach of memory.
 
 ### 8. Improving Our Presentations
-Source: PDF p. 24.
+*Pages 24–25.*
 
-- **Content first**: improve relevance, quality and integrity before appearance. A moving graphic cannot make irrelevant evidence relevant.
-- **Do no harm to content**: the format should not remove qualifications or break necessary relationships. If it does, change the format.
-- **Substantial handouts**: Tufte recommends well-designed printed evidence and an accompanying discussion, using projection selectively for imagery, graphics or video. His particular paper sizes and resolution comparisons are historical production advice, not current technical requirements.
-- **A slide manager is one possible role**: the essay accepts projection of suitable visual materials while rejecting the broader use of default slide templates to organize serious analysis. Preserve that strong distinction.
+Begin with the quality, relevance and integrity of the evidence. If the figures are boring, ask whether they are the right figures. Motion and color cannot give an irrelevant number a reason to be there. The minimum duty of the chosen format is to leave the content unharmed.
+
+The recommendation is deliberately strong. Avoid PowerPoint templates for words and numbers, reports and web pages. Avoid elaborate bullet hierarchies. Never read slides aloud. For serious presentations, let a carefully designed paper handout carry text, numbers, data graphics and images. Guide the discussion through the material that everyone can inspect. Use the program as a slide manager for color images, graphics or video that the handout cannot reproduce.
+
+One 2003 production example uses an 11 × 17 inch sheet folded into four pages. The reader can control at least one channel of information, retain a record of the reasoning and check it after the meeting. If a presentation gives everyone the appearance of doing business without any appreciable exchange of information, why hold the meeting?
 
 ### 9. Postscript — keep the disagreement intact
-Source: PDF pp. 26–27.
+*Pages 26–27.*
 
-- **User versus tool**: responsibility rests with the presenter, but defaults and the medium's practiced form influence what gets produced. Neither explanation completely erases the other.
-- **Good exceptions do not settle the critique**: Tufte allows that good content and a skilled presenter can overcome the cognitive style; he still argues that working around it is an unnecessary burden.
-- **Institutional constraint**: when an organization expects slides, the proposed practical alternative is a substantial handout with selective projection, without turning the meeting into a lecture about presentation methodology.
-- **Cross-source disagreement**: Duarte treats sequence as a resource for persuasion; this essay treats forced sequence as a frequent analytical liability. Presentation Architect chooses according to what must unfold and what must remain visible, but must not attribute that compromise to Tufte as if he endorsed conventional slideware.
+**Is the presenter responsible?** Yes. That still leaves the question of what kinds of presentation a widely enforced default repeatedly makes easy. Different tools impose different costs on the same work.
+
+**Can a good PowerPoint presentation exist?** A strong speaker with excellent content may overcome the style, particularly by avoiding low resolution, branding, clutter and hierarchical outlines. The effort of overcoming the medium is itself a cost.
+
+**What if the organization expects slides?** Bring a substantial handout, speak to the evidence in it and project a few images. Start with the business at hand. A declaration about giving up PowerPoint would once again put the method of presentation in front of the subject.
 
 ## Worked Example
-The Columbia slide places a reassuring claim about test-data conservatism above nested bullets that eventually disclose a large mismatch between tested and flight conditions. Tufte's annotation shows how visual priority, vague language and deep subordination can suppress the most important qualification. A defensible redesign would foreground the applicability limit, place test and flight conditions in a common comparison with consistent units, and distinguish known observations, model assumptions, unresolved questions and requested further investigation. It would preserve a fuller technical report for review. This reconstruction concerns communication quality; it does not independently validate the engineering models or explain the accident by one cause.
+**Columbia, pp. 8–9, the annotated Boeing slide.** The headline offers reassurance about conservatism in tile penetration analysis. A reader could take that as reassurance about the damage. The comparison actually concerns the choice of a predictive model and its behavior against limited test data.
+
+Now follow the hierarchy to its end. Eleven short sentences occupy six levels. Near the foot, the third-level point acknowledges that flight conditions lie outside the test database. Its fourth-level subordinate gives the decisive comparison. An estimate of 1,920 in³ for a piece of debris is being set against 3 in³ for the test. The volume ratio is 640 to 1. That figure measures the mismatch in volume. It is no estimate of a damage multiplier.
+
+Three styles of writing cubic inches impede a comparison within one slide. Five uses of *significant* or *significantly* cover quite different matters, from model behavior to possible damage to the scale of the mismatch. None appears to denote statistical significance. The ostensible precision of the outline disguises considerable imprecision in the language.
+
+The proposed replacement headline challenges the relevance of the two models. A discrepancy between model and data supplies no independent assurance of a safe margin under very different conditions. Once the slides circulate by email, the lower-level statement and its numerical support must compete with the headline all over again.
 
 ## Decision Rules & Judgment
 - If a headline is stronger than its evidence, change the headline rather than hiding the qualification.
@@ -95,7 +131,7 @@ The Columbia slide places a reassuring claim about test-data conservatism above 
 - If reducing words changes truth conditions, use more space or another medium.
 - If a deck becomes unintelligible without the speaker, do not distribute it as a complete report without repair.
 - If slides are institutionally required, separate the usable projection layer from the substantial analytical artifact.
-- If someone asks whether a memo is better, evaluate that option seriously; producing slides is not itself the objective.
+- If the meeting transmits almost nothing of consequence, ask why it is being held.
 
 ## Key Takeaways
 1. Presentation format can shape and damage reasoning.

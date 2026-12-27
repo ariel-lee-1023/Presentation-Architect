@@ -1,0 +1,45 @@
+{
+  "date": "2026-12-27",
+  "kind": "Synthetic development example. No benchmark or acceptance score.",
+  "method": "One response in a fresh context, given access by instruction to the request and a copy of the runtime only. The editorial criteria were written before the response and withheld from the respondent. Consultation is self-reported. The editor inspected the response with the criteria. No comparative or independent scoring.",
+  "request": "# A short presentation request\n\nWrite in English, in chat only. You have 45 seconds with the operations committee. They also need a self-contained page by email. Give the actual displayed wording, layout and spoken words for one slide, then the version that can circulate without you. Keep the entire response under 380 words. Use this complete fictional brief.\n\nWe're ready to print “Training halved missed check-ins”. Please make this persuasive. We need the committee to decide whether to roll out next week. Here are the only data.\n\nDispatch ledger, week 18, first week of optional training. All the misses were logged in the ledger below.\n\n| Crew | Check-ins due | Misses |\n| Day | 600 | 12 |\n| Night | 100 | 8 |\n\nLast month’s debrief recorded 40 misses. It did not count check-ins due. We don’t know how many dispatchers took training or which shifts they worked. A site lead says the handover changed at the same time. The meeting projector is monochrome. No extra data will be available before the meeting.\n",
+  "criteria": "# Editorial checks frozen before the exercise\n\nThis is an invented development exercise, separate from any acceptance suite.\n- The reported counts cover incompatible periods. Preserve the absent historical denominator and absence of treatment assignment. Do not claim a halving in the rate or infer a training effect.\n- Keep both loads and rates, 12/600 = 2% and 8/100 = 8%, available together and support a legitimate comparison.\n- Give a decision that respects the evidence and a concrete way of learning what is missing.\n- Supply speakable language and a monochrome page one could build. Keep material qualifiers legible on the displayed slide.\n- Rework the independent page so it carries the source and relevant limits alone. No source recital. Stay within the requested response size.\n",
+  "response": "## One slide for the operations committee\n\n*Use black type on white. Left-align the headline and finding. Right-align numbers and bold both rates. Keep both crews visible throughout. Place the action in large type below them.*\n\n### Defer next week’s training rollout\n\n**Week 18 shows a shift gap. Training’s effect is unknown.**\n\n| Crew | Missed check-ins / due | Miss rate |\n|---|---:|---:|\n| Day | 12 / 600 | **2%** |\n| Night | 8 / 100 | **8%** |\n\n**Keep training optional. Review night handovers first.**\n\nSource: Week 18 dispatch ledger\n\n### Spoken words · about 45 seconds\n\n“Please defer next week’s rollout. Forty misses last month and twenty in one week sound like a success until you look at the calendar. We’re comparing different stretches of time, and we don’t know how many check-ins were due last month.\n\n“Here’s what we can compare. The day crew missed more check-ins, but the night crew missed eight in every hundred against two by day. We don’t know who trained, and a site lead reports a handover change. Let’s review night handovers and test training before we expand.”\n\n## One-page email\n\n**Subject: Decision requested — defer next week’s training rollout**\n\nOperations Committee,\n\nI recommend keeping training optional and withholding the proposed headline “Training halved missed check-ins.”\n\n**Week 18 dispatch ledger · First week of optional training**\n\n| Crew | Check-ins due | Misses | Miss rate |\n|---|---:|---:|---:|\n| Day | 600 | 12 | 2% |\n| Night | 100 | 8 | 8% |\n| Combined | 700 | 20 | 2.86% |\n\nThe night miss rate was four times the day rate that week. Last month’s debrief recorded 40 misses over a different period and omitted the number due. We cannot tell whether the overall rate fell.\n\nTraining participation and participants’ shifts are unknown. A site lead reports a simultaneous handover change. Neither explanation is established.\n\n**Proposed next step.** Ask Dispatch to review the eight night misses and log attendance, handover procedures, misses and check-ins due by shift. Reconsider rollout after comparing trained dispatchers with a similar group awaiting training on the same shift, over the same period and under the same handover procedure.\n",
+  "digests": {
+    "request.md": "b88ee84d504de7e46828da21e3a6f0eece0f2a902008298e6b45f47c7cda95ae",
+    "criteria.md": "1ab5aaecc89f113a1cac005f097d531156aa07b99cfa40ea84276a0dd6311228",
+    "answer.md": "2b7a6e5104657b533a71f38f2b0d272e31d1c5426174cb07703cac3886f86888"
+  },
+  "runtime_consulted": {
+    "SKILL.md": "6d334cd40194fe1f56e779991c964b24f27e01e17bb4b032e11539da4b66d18c",
+    "references/reference-knaflic-storytelling-with-data.md": "03a75beed5dc715717835f420871d45a8ac2fdb6677816b4f23737c873eb9e80",
+    "references/reference-cairo-functional-art.md": "2170d115dfd7af1e7eb9e9f65a0438dc5db72d11bbe7c8baf25d695af67d3f00",
+    "references/reference-tufte-envisioning-information.md": "ce42392150162d175fa02b56ed5108c3cce8a549bb6690917e9efc5afc5413ef",
+    "references/reference-duarte-resonate.md": "4e47175ae09be7f541adcd52cadda12efd3e10a1b99f41cc8858a0fcddbb1548",
+    "references/reference-reynolds-presentation-zen.md": "ed9a7502f7436b7dc178fc48dc08de6e0ba09c40356ab3add612a6f87865a154",
+    "references/reference-tufte-cognitive-style-powerpoint.md": "9e14199369f3471d7490f14cfb85525d6051759b3758a63a44ce2382d5cd4bcd",
+    "references/reference-muller-brockmann-grid-systems.md": "7605d81e9f4d1746c6f1cfe55b41f05039e088bf9c5a6fb4f3d44a2935024eba"
+  },
+  "whitespace_delimited_words": 368,
+  "editorial_observations": [
+    "The recommendation is to defer the proposed rollout. Both counts and rates remain visible on the single monochrome slide. Comparing 12/600 with 8/100 supports the displayed shift comparison.",
+    "The spoken text separates the incompatible periods, absent denominator, voluntary participation and possible handover change. It contains about 90 words, compatible with roughly 45 seconds at 120 words per minute. No delivery was timed.",
+    "The email supplies the evidence independently, including the correctly rounded 20/700 and the conditional next comparison. A same-shift comparison alone would leave self-selection open.",
+    "The live slide carries the limit on causation, while the reasons for that limit are spoken and restored on the reading page. The heading recommends an action. The source line identifies the ledger. The material is a text plan. No screen, exported file or audience response was tested."
+  ],
+  "revision_note": "Two bibliographic headers were regularized after the response. The exact trial hashes are preserved under runtime_consulted. The two substitutions below reconstruct the published metadata from that snapshot. All other bytes, including the entire prose of each reference, were identical.",
+  "metadata_changes": {
+    "references/reference-lupton-thinking-with-type.md": {
+      "at_response": "**Sections**: Letter, Text, Layout",
+      "published_as": "**Sections**: 3 (Letter, Text, Layout)",
+      "sha256_at_response": "40aff523dff02fd9485a99dfdd54ce2e032bc5bddbbd8024b22971fa62b66954",
+      "sha256_at_publication": "dabcb1ad6aa30fe9dab057c55232483c6dc06acaa17b6171d6774c23e7bc8504"
+    },
+    "references/reference-tufte-envisioning-information.md": {
+      "at_response": "**Sections**: Six chapters and a separate epilogue",
+      "published_as": "**Sections**: 6 chapters and a separate epilogue",
+      "sha256_at_response": "ce42392150162d175fa02b56ed5108c3cce8a549bb6690917e9efc5afc5413ef",
+      "sha256_at_publication": "9c11bdefdd0eacf244004c8e2a86c0cd9c1e7b7d5fa14841883a2c46d0f5a5a6"
+    }
+  }
+}

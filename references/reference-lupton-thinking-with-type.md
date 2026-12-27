@@ -1,78 +1,126 @@
 # Thinking with Type — Ellen Lupton
-**Format**: Markdown with selected PDF text and visual checks | **Pages**: 259 PDF pages | **Sections**: 3 | **Depth**: study
+**Format**: English text, multilingual specimens and plates | **Pages**: 259 PDF pages | **Sections**: 3 (Letter, Text, Layout) | **Depth**: study
+**Edition**: Princeton Architectural Press, third revised and expanded edition, 2024. Add two to the printed page numbers below for PDF positions.
 
 ## Mental Model (read first)
-Typography makes language into a navigable spatial and semantic structure. It determines what belongs together, what can be scanned, what remains readable and what an audience encounters first. Select type in relation to actual content, script, reader and medium; refine spacing and hierarchy as a system. The supplied source is the **third revised and expanded edition (2024)** of *Thinking with Type: A Critical Guide for Designers, Writers, Editors, and Students*. Its three main parts are Letter, Text and Grid. This edition expands attention to international scripts, inclusive design, variable fonts and responsive systems; it should not be collapsed into a few rules about Latin typefaces.
+A typeface gives shape to marks designed for repetition. Spacing makes them into words, lines and larger groups. A layout lets a reader move between those groups and the whole. Decisions at one scale change the choices available at the next. A word that becomes bold may grow wider, force a line break and move a caption away from its image.
+
+The main discussion concerns Latin typography. The anatomy plates and contributed essays on other writing systems introduce distinct conventions (introduction, p. 7).
 
 ## Frameworks & Structure
 ### Part I — Letter: form, implementation and selection
-Source: Letter part; supplied Markdown lines 533–556, 976–1031, 1300–1329 and 1481–1529.
+*Humans and Machines, pp. 8–31. Anatomy, pp. 32–39. Typefaces and Fonts, pp. 40–101.*
 
-- **Typeface and font**: a typeface is the design; a font is a particular usable implementation. In production, confirm the actual font and available styles rather than treating a family name as a complete specification.
-- **Anatomy**: x-height, counters, ascenders, descenders, stroke contrast, width and terminals affect texture and recognition. Two nominally equal point sizes can look very different.
-- **Height and width**: choosing a face changes occupied space as well as tone. A condensed face can fit more characters, but compression and reduced distinction may impair reading. Judge the full tradeoff at final scale.
-- **Classification**: historical and formal categories help describe letterforms. They are tools for observation, not an exhaustive canon of acceptable typefaces.
-- **Functional selection**: ask what readers will do, what languages and symbols are needed, which weights or styles are required and how efficiently the text must occupy space. Test candidate fonts with real content.
-- **Voice**: confidence, intimacy or informality can be part of the choice, but associations are contextual. A serif/sans label does not automatically establish authority or modernity.
-- **Text first or headline first**: long reading can begin with a capable text family; a poster or identity may begin with a distinctive headline face and add a quieter companion. Let the dominant job determine the starting point.
-- **Families and superfamilies**: coordinated weights and styles can create hierarchy without adding unrelated typefaces. Add a second family when it supplies a needed function or voice, not to meet a quota.
-- **Pairing**: seek useful differences and compatible qualities. Proportion, letter shapes, historical or cultural associations and language support all matter. Lupton permits subjective judgment; one categorical ban cannot replace inspection.
-- **Capitals and italics**: these are distinct forms and conventions. Apply them to a defined role and check their reading effect. Avoid treating an italic as merely a mechanically slanted roman or capitals as automatically more legible.
-- **Numerals**: lining versus oldstyle concerns height/form; tabular versus proportional concerns spacing. These are separate dimensions. Tabular numerals support aligned numerical columns, while proportional forms can suit running text. Inspect which options the font provides.
-- **Punctuation**: quotation marks, dashes and other marks belong to the reading system. Correct forms and consistent spacing prevent small typographic inconsistencies from interrupting interpretation.
-- **Optical sizes**: text and caption styles often have sturdier strokes, larger counters or other adjustments for small output. Display styles can fail when reduced. Enlarging a robust caption style and shrinking a delicate display style are not equivalent operations.
-- **Variable fonts**: adjustable type systems add flexibility, but the actual axes and rendering support depend on the font and production environment. This reference does not guarantee support in a particular slide application.
-- **Lettering and type design**: custom forms can be expressive, but a successful title treatment does not establish fitness for sustained reading. This distillation preserves the distinction without reproducing the book's drawing exercises.
+#### The same nominal size can produce different results
+
+Handwriting leaves a particular trace. A printing system has to repeat forms. The tension runs from the fusion of Gothic and Italian forms in Nicolas Jenson’s work, through the gridded capitals of the Romain du Roi, to a digital face such as Barry Deck’s Template Gothic, which takes its forms from a physical stencil. Classification helps describe traits, but a design can inherit features from several categories.
+
+A **typeface** is the design. A **font** supplies the means to display or print it. File formats, available styles and distribution terms differ. The name alone tells little about how the type will perform in the intended use.
+
+- The **em square** sets the nominal size. Look next at how the glyphs fill it. Compare cap height, x-height, counters, ascenders and descenders. A generous x-height can make equally sized text look larger. Curves can extend slightly beyond a line of alignment.
+- **Set width** includes the form and its side bearings. A designed condensed or extended style controls the strokes as well as the fit. Scaling one axis of an ordinary font distorts their relative weights.
+- **Monospace** gives every character the same width. **Uniwidth** lets characters differ from one another while holding each character’s width steady through changes in weight. In the Noi Grotesk specimen on p. 52 a control can go bold on hover without growing wider. Spaces within the same word appear tighter as strokes grow heavier.
+- **Typographic color** is the aggregate darkness and texture of a passage. Changing the weight, spacing or density of strokes can alter it even in a one-color job.
+
+#### Choose for the work, then for the relationship
+
+What will the reader do, and what voice should the type carry? Consider language support, space efficiency and range of styles. Try candidates with real text. In a long publication, start with the text family and see what it can supply for captions and headings. In a poster or identity, begin with the display role. A single family can do many jobs. A superfamily such as Adelle or Scala offers related serif and sans forms.
+
+When pairing families, look for a worthwhile difference and a reason they belong together. Proportions, the shapes of *a* or *g*, a period or a cultural association can connect faces of quite different character. Measurable common features and subjective associations can both help. A fixed canon leaves out other histories (pp. 40, 54–67).
+
+| Need | Distinction to inspect in the specimen |
+|---|---|
+| Capitals and small caps | A designed small capital maintains substance at its reduced height. A shrunken full capital often looks starved. A block of capitals can take tight line spacing because it lacks the usual pattern of ascenders and descenders. |
+| Inline contrast | A drawn italic can change the forms. An oblique may follow the upright more closely. Automatic slanting, upright italics and deliberately back-slanted forms have different origins. |
+| Numerical alignment | Lining and oldstyle figures differ in their vertical forms. Tabular and proportional figures differ in their spacing. All four combinations are possible. Tabular widths support columns, while lining forms sit comfortably among capitals. |
+| Punctuation | The shape of a comma alone can reveal much about a design. Grammatical use and typographic treatment vary by language. |
+| Tiny captions or a large heading | Optical sizes can give a micro style sturdier strokes, taller x-height and larger counters. A display cut can carry finer detail. Compare the actual optical styles at their intended sizes. |
+
+**Variable fonts, pp. 84–87.** One file can offer a range of instances. The registered axes are weight, width, italic, slant and optical size. Look at the axes supplied by the particular design. A continuous axis allows choices between named styles, a toggle offers discrete alternatives, and a custom axis may change a feature as specific as x-height. An optical size can respond to use automatically where supported.
+
+**Ornament, lettering and type design, pp. 88–101.** Ornaments can divide or frame material. Custom lettering can integrate a particular image and word. A repeatable alphabet requires a concept and a system of parts. Begin with a few letters such as *o, u, h, n*, develop recurring curves and strokes, then set side bearings and pair spacing. In the modular exercise, a grid of squares or dots supplies the shapes. Tiny stair-steps that merely imitate curves evade the constraint. In the dessert exercise, a product name, logotype and packages for three flavors test how a typographic identity can vary.
 
 ### Part II — Text: reading, spacing, hierarchy and inclusion
-Source: Text part, printed pp. 102–201; PDF pp. 150 and 158 checked; Markdown spacing, scale, inclusion and Chinese typography sections.
+*Readers, Writers, and Users, pp. 102–113. Columns, Lines, and Spacing, pp. 114–155. Hierarchy and Structure, pp. 156–171. Multiplicity of Scripts, pp. 172–203.*
 
-- **Readers, writers and users**: a text is encountered for a purpose. Browsing, finding a value, reading an argument and following a live explanation call for different arrangements.
-- **Columns and alignment**: line length, alignment, type size and leading act together. A narrow column with excessive spacing or a wide column with tight leading can be difficult even if the typeface itself is clear.
-- **Paragraph structure**: spacing and indentation show how thought is segmented. Use a consistent signal for a new paragraph and reserve larger separations for larger structural breaks.
-- **Short lines**: captions, sidebars and narrow labels need their own setting decisions. Do not assume the treatment of long prose will work after shrinking the box.
-- **Kerning** adjusts particular character pairs. **Tracking** changes spacing across a range of characters. Diagnose the level of the spacing problem before changing an entire text block.
-- **Capital tracking**: open spacing can suit capitals or small capitals. Broadly spaced lowercase and italics often disrupt the forms' intended relationships. These are context-sensitive observations, not a numerical tracking standard.
-- **Vertical space**: leading and paragraph spacing establish rhythm and grouping. A blank gap communicates a relationship; it should not arise only because a box was stretched.
-- **Vertical text**: writing systems have different conventions. Chinese and Japanese can have established vertical arrangements; stacking Latin letters one below another often disrupts their relationships. Rotation and stacking are different operations.
-- **Legibility** concerns identifying words and glyphs. **Readability** concerns understanding a text. Lupton questions a hard binary: size, spacing, familiarity, ability, context and purpose can affect both.
-- **No universal serif verdict**: the source presents competing historical judgments and a distance-reading example. Assess the actual forms under the actual conditions instead of asserting that all serif or sans-serif text is superior.
-- **Hierarchy and structure**: a hierarchy should mark relationships consistently. More prominent does not have to mean physically above, nor does every hierarchy require many sizes.
-- **Minimal hierarchy** can use alignment and space with few styles. **Layered hierarchy** can employ richer differences. Both require a legible relationship between form and structure.
-- **Type scale**: ratios or historical sizes can help establish related levels. Lupton treats scales as a preference, not a law. A mathematical progression may need adjustment when faces have different proportions; the golden ratio can create overly dramatic jumps.
-- **Role consistency**: choose a manageable set of roles for title, heading, body, caption, source and data label. Test whether those roles remain distinguishable in actual content rather than trusting their nominal size difference.
-- **Visual and semantic hierarchy**: large bold text and an actual semantic heading are not the same thing. Assistive technologies need meaningful structure as well as visible distinction.
-- **Inclusive design**: use plain language and examples; provide image descriptions and audio captions; identify table rows and columns; write meaningful links and labels; provide strong light/dark contrast; avoid relying on color alone for essential meaning.
-- **Implementation boundary**: these principles do not certify accessibility compliance. A concrete artifact must be checked in its target format, including reading order and supported semantics.
-- **Multiplicity of scripts**: the edition includes Arabic, Chinese, Korean, Japanese, Indic scripts and the Kigelia project for African scripts. Do not project Latin punctuation, alignment or spacing assumptions onto every writing system.
-- **Chinese typography**: traditional and simplified forms, internal character balance and variable stroke density matter. The source describes common full-width arrangements and different horizontal/vertical conventions. Its examples are not a guarantee that every contemporary font or punctuation feature behaves identically.
-- **Language coverage before aesthetics**: confirm the needed glyphs and script conventions. A visually attractive Latin family may not provide the required companion script; fallback can change line breaks, weight and alignment.
+#### Control the column without losing the sentence
 
-### Part III — Grid: spatial structure across a series
-Source: Grid part, printed pp. 204–245; PDF pp. 222, 236 and 242; supplied Markdown lines 4580–4620.
+Running text flows between pages, columns and containers. Its treatment needs continuity even when the space changes. Start with the typeface, size, alignment and **measure**, the line length, together. A loose range of 35–75 characters accommodates several recommendations for Latin text. Very long lines complicate the return to the next line. Very short ones make the reader jump too often.
 
-- **Scaffolds and skeletons**: a grid establishes relations within a field. It should make content easier to organize and vary, rather than merely divide a page into identical boxes.
-- **Symmetry and asymmetry**: symmetrical arrangements often feel stable and place emphasis centrally. Asymmetrical arrangements need other balancing relationships. Neither is inherently correct for every communication.
-- **Borders versus grids**: a border defines an outside boundary; a grid organizes relations from within. A frame around every item is not equivalent to a coherent internal system.
-- **Grouping**: proximity, space and alignment can create units without drawing a container. Distinct groups need perceptible separation, but related parts should not look accidentally disconnected.
-- **Alignment**: objects can connect across distance through shared edges, axes or baselines. Optical differences can matter even when software reports exact coordinates.
-- **Borders and ornaments**: Lupton allows expressive frames and boxes. Evaluate whether they gather content, establish a rhythm or produce a useful emphasis; do not mistake every visible border for clutter.
-- **Manuscript grid**: one dominant text area suits sustained reading. It provides a different organization from a collection of independent panels.
-- **Column grid**: text and images can span one or several columns. Gutters and horizontal hang lines create variation while the underlying grid maintains coherence.
-- **Modular grid**: horizontal divisions combine with columns to form repeatable units. Use modules where the content benefits from comparable positions and sizes.
-- **Baseline grid**: related line spacing aligns text blocks across a document. Choose a base increment and make other levels compatible; not every line of every element must land on the same baseline.
-- **Responsive layouts**: a changing viewport can require changes in position, scale and typography. The source discusses media queries and fluid approaches. A fixed slide exported to a phone does not become responsive merely by being reduced.
-- **Serial design**: a system must remain recognizable across varying content. Repeated typography and spatial relationships can coexist with distinct compositions. A template should tolerate long titles, short items and changing imagery.
+Break centered lines for sense, keeping phrases intact. In flush-left text, look along the rag. Wedges, ladders or an oddly even outline can compete with the words. For justification, longer lines, hyphenation and controlled adjustment of spacing can reduce holes. Flush right suits Arabic reading and can also work in short Latin blocks. The bilingual *After Memory* has two covers and gives its Arabic and English halves different entry directions (p. 122).
+
+An indent signals a paragraph break. The first paragraph and the one after a heading generally need no such signal. Space can mark the division instead. A short last line may respond to local spacing, hyphenation, a different break or suitable editing. A uniform column height may matter more in a particular layout. Automated reflow makes the occasional stranded line hard to avoid.
+
+#### Diagnose the level of spacing
+
+**Kerning** changes a particular pair. Begin with the font’s own spacing. Open and angled forms such as W, Y, V and T can expose conspicuous gaps in a headline. **Tracking** changes spacing across a range. Larger display type may benefit from tightening as the spaces grow along with the forms. Loosely spaced lowercase, especially italic, can lose its cohesion. Keep adjustments in running text subtle.
+
+**Leading** measures from baseline to baseline. The print convention of 10-point type on 12 points and a screen line height of 1.5 em are starting points. A long line, a large x-height or long descenders may call for more room. A multiline heading often coheres better with less. Paragraph spacing is a separate control. A half line can mark a paragraph break without opening a large hole in the column.
+
+**Vertical setting.** A Latin line rotated through 90 degrees keeps letters together along a baseline. A stack asks for new spacing. Centering, capitals or a wider slab-serif I can steady uneven widths. Chinese and Japanese have established vertical forms and conventions of their own.
+
+**Legibility and readability.** Seeing and identifying characters differs from comprehending a text. Beatrice Warde’s historical comparison favored the reading experience of Baskerville even where a heavier sans might be easier to identify in isolation. Size, spacing, contrast, familiarity, ability and purpose affect both tasks. Clear prose helps in a way a counterform cannot. Put the actor and action early and give them concrete language.
+
+The texture exercise on p. 152 deliberately sets reading aside to study the patterns that emerge as marks overlap. The space exercise on p. 154 uses letter positions to convey the meaning of a word. Their aims differ from those of the running text.
+
+#### Make the structure available twice
+
+A **minimal hierarchy** can begin with a single style. Use alignment, indentation and space to disclose relationships. A **layered hierarchy** adds scale, weight, style and texture. Either approach must express the parts consistently. The geometric scale on p. 164 starts with a body size and multiplies successively. For the ratio 2 to 3, a base of 10 becomes 15 and then 22.5. Faces of unlike proportions may make a calculated progression too restrictive.
+
+The recipe exercise (p. 170) tests what each variable adds. Arrange the title, introduction, ingredients and instructions in one style on a modular grid. Sharpen the distinctions with size, weight and style. Only then try color, lines and shapes. Compare the stages to see what space alone already accomplished.
+
+**Visual hierarchy** shows structure in the composition. **Semantic hierarchy** identifies a region, heading, list or other element by its function. A large bold line can be clear to a sighted reader while leaving a screen reader with no indication that it begins a section. In digital publishing, map styles to structural tags and check the actual navigation order.
+
+Inclusive content uses familiar words and examples, image descriptions, captions for audio, specific link and button labels and identified table rows and columns. Declare the language, check PDF order for keyboard and screen-reader use, provide light-dark contrast and preserve essential distinctions without relying on color alone.
+
+#### How script changes a spacing decision
+
+The following are contributed treatments in the English edition. The anatomy plates on pp. 33–38 and longer essays have separate credits.
+
+- **Arabic, Khajag Apelian and Wael Morcos, pp. 174–177.** Joining and required fusions change word shapes, surrounding space and paragraph texture. Arabic text can run right to left while the number inside it reads left to right. A different calligraphic treatment or a change of color can supply the emphasis often given to italic in Latin.
+- **Chinese, Caspar Lam and YuJune Park, diagrams by Naiqian Wang and Stephanie Winarto, pp. 178–181.** Traditional, simplified and variant forms require attention to the actual text. In the illustrated full-width setting, equal character blocks hold radically different amounts of ink. Compare centers of gravity and internal axes. The examples show horizontal reading from left to right and vertical columns progressing from right to left. Around twenty to thirty characters is common in a line of body text in this account. Shorter text can align left.
+- **Korean, Moon Jung Jang and Taekyeom Lee, pp. 182–189.** An initial consonant, medial vowel and possible final consonant form a larger block. The vowel arrangement helps determine a horizontal, vertical or mixed configuration. The length of a stem can change with its companions. Horizontal lines are common, with vertical setting available for tall spaces.
+- **Japanese, Ryoko Nishizuka, pp. 190–193.** Kanji and kana share the line. Switching writing mode can require a different glyph for a small kana or punctuation mark. The small *tsu* and ideographic comma in the vertical specimen change position within the square. Enlarging Latin to match the visual size of kanji can overshoot.
+- **Indic typography, Shiva Nallaperumal, pp. 194–199. Anatomy plates by Akshita Chandra.** Matras modify a base form. The body-text comparison lightens complex Devanagari to balance texture with Latin. Kannada and Telugu can have several levels of marks below the baseline. Matching the overall color of a paragraph need not homogenize these forms.
+- **Kigelia, Mark Jamra and Neil Patel, pp. 200–203.** The multiscript family involved experts inside and outside the language communities, with mobile reading in mind. In N’ko, right-to-left writing includes signs for vowel and tone. The necessary support goes well beyond assigning one alphabet to a country.
+
+### Part III — Layout
+*Scaffolds and Skeletons, pp. 204–217. Balance and Alignment, pp. 218–229. Grids, pp. 230–249.*
+
+A spread can mirror its halves across the spine while running heads, page numbers and commentary in the margins offer other ways into the text. A composition balanced around a center makes that center easy to find. Asymmetry asks for counterweights and for alignments that hold across unequal areas.
+
+**See the groups before drawing the boxes.** Compare the gap between a caption and its image with the gap to neighboring material. Proximity, shared treatment and alignment can group them. A single change of color, size or weight can release an element from an established pattern. Decide whether the relation calls for a shared edge, center, baseline, cap height or x-height.
+
+A border can gather a group, frame the outside or suggest depth through overlap. A grid can stay invisible until the content activates it. These are different resources. Neither requires the other.
+
+| Grid | Construction and use |
+|---|---|
+| Manuscript | Place a single block inside margins. For facing pages, design the spread with inside and outside margins. |
+| Column | Give blocks different spans and retain the gutters. Horizontal hang lines can interrupt the vertical rhythm. |
+| Modular | Divide the columns into rows related to the text leading. The resulting units need rarely be square. |
+| Baseline | Set the body size and leading, then choose related increments that bring neighboring columns and subordinate styles back into alignment. |
+
+**A grid in lines, p. 240.** Start with 10/12 body text and a 12-point increment. Try 18/24 headlines, 14/18 subheads and 8/12 captions. A heading can return to the grid periodically. In the margin specimen only the first line of the caption shares the body baseline. For modular rows, a column holding 42 lines divides into seven groups of six. Reserve one line per group for the gutter except at the end. Absorb leftover space at the margins.
+
+**Responsive and serial design.** A threshold can trigger a layout change. Fluid type can vary more gradually with the available space. Size, optical styles, line height and other variables can respond together. A recurring card in a catalog must remain recognizable as the entry becomes shorter or longer and its position changes.
+
+In *Grid and Anti-Grid* the same text starts on a modular grid in black, then takes an alternative structure suggested by such things as a game board or a found object. *Extended Series* takes a typographic system from a set of posters or posts into a website or publication. The test is whether varied items can remain distinct while the system continues to hold.
+
+## Worked Example
+
+**Distance reading, printed p. 148, PDF 150.** In Erik Spiekermann’s postcard for FF Info, the sign-like setting puts a fixed horizontal limit on a word that has to register quickly. Wider characters may be easier to distinguish at a given height. Increase width while holding the available sign area constant and the entire word may have to shrink. The loss in height can make the lettering harder to see.
+
+FF Info, by Erik Spiekermann and Ole Schäfer, uses narrow forms to save space and rounded strokes in anticipation of detail lost at a distance. One argument for serifs is the stronger indication of endpoints. Here a different solution addresses the conditions of the whole word on the sign. The illustration makes the width tradeoff concrete without establishing a general winner between serif and sans.
 
 ## Decision Rules & Judgment
 - If hierarchy is unclear, assign consistent textual roles before selecting another font.
-- If text fits only by shrinking, reconsider width, allocation, wording constraints and medium together.
-- If numerical columns wander, inspect numeral spacing and alignment, not just font size.
+- If an awkward line remains, weigh a local repair against the rhythm of the column.
+- If numerical columns wander, inspect figure widths and alignment separately from their height.
 - If a display face fails in captions, test a text or caption optical style.
 - If a mathematical scale produces awkward jumps, adjust it to actual content and type proportions.
-- If a deck uses multiple scripts, test actual glyphs, fallback, line breaks and script conventions.
+- In mixed scripts, check how marks, joining, alignment and reading direction affect the line.
 - If visible hierarchy is clear but reading order is inaccessible, repair the semantic structure where the format supports it.
-- If a template works for one sample, test its longest titles and densest labels before adopting it across the deck.
+- Try the same component with longer and shorter entries and across the available widths.
 
 ## Key Takeaways
 1. Typography expresses structure and supports reading.
@@ -80,24 +128,3 @@ Source: Grid part, printed pp. 204–245; PDF pp. 222, 236 and 242; supplied Mar
 3. Distinguish character recognition from comprehension without making them a false binary.
 4. Visual hierarchy and semantic hierarchy both matter.
 5. Language and output conditions can change the correct typographic choice.
-
-## Key Concepts
-**Typographic color** is the overall tonal texture of text, not only ink hue. **Leading** governs line spacing; **kerning** and **tracking** act at different horizontal scales. **Optical size** adapts forms to output size. **Hierarchy** marks relationships. **Semantic structure** gives machines and assistive readers access to those relationships. **Serial design** tests whether a visual system can survive content variation.
-
-## Worked Examples
-### Distance reading changes the width decision
-Source: printed p. 148, PDF p. 150, text and image inspected.
-
-The FF Info road-sign example complicates the intuition that wider letters are always easier to recognize. On a sign with fixed space, a wider design may have to be set smaller. The relevant comparison is the whole sign at its viewing distance, including form, size and fit. For a projected slide, compare real title samples at final scale before deciding that a wider face or larger nominal point size solves legibility. This is a transfer of the example's reasoning, not a measured projection result.
-
-### A hierarchy that survives content — architect application
-A deck uses one large title, a section label, explanatory body text, data labels and sources. Assign each a stable role. Test a long title, a multi-line chart annotation, a numeric table and a bilingual slide. Correct relationships and wrapping before adding another font. Use tabular numerals where numerical columns must align; check script coverage and export substitutions. The specific slide workflow is synthesis, grounded in Lupton's treatment of hierarchy, numerals and serial design.
-
-## Connections
-- [Grid Systems](reference-muller-brockmann-grid-systems.md) gives deeper construction discipline; Lupton connects grids with text, semantics, responsiveness and a broader expressive range.
-- [The Non-Designer's Design Book](reference-williams-non-designers-design-book.md) offers forceful beginner heuristics. Its categorical pairing cautions differ from Lupton's contextual examination of similarities and differences. Preserve that difference when a design is intentionally subtle.
-- [slide:ology](reference-duarte-slideology.md) connects typographic importance with the purpose and composition of a slide.
-- [Envisioning Information](reference-tufte-envisioning-information.md) shows why fine distinctions and quiet structure can support rich evidence. Strong hierarchy need not mean a large display headline on every page.
-
-## Limitations & When NOT to Use
-This reference is a selective operational distillation, not a type specimen catalog or a full history of typography. It does not reproduce exercises or exhaustively explain every script. Consult script-specific expertise for detailed multilingual production. It supplies no universal presentation font size, required font count, word limit or accessibility certification. Some layouts deliberately test conventions; do not turn those examples into permissions for unreadable evidence. For current font availability, licensing or application support, check the relevant current source.

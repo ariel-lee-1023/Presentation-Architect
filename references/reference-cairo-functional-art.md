@@ -1,112 +1,136 @@
 # The Functional Art: An Introduction to Information Graphics and Visualization — Alberto Cairo
-**Format**: Markdown with PDF available for diagrams | **Pages**: 388 PDF pages | **Sections**: 17 (9 method chapters and 8 profiles) | **Depth**: study
+**Format**: English text and illustrated PDF | **Pages**: 388 PDF pages | **Sections**: 19 (nine numbered method chapters and ten profiles) | **Depth**: study
+**Edition**: Copyright 2013.
 
 ## Mental Model (read first)
-An information graphic is a tool for reasoning. Start from the questions a reader should be able to answer, then choose forms that enable those operations accurately. Function constrains form without dictating one inevitable design. A graphic can offer both a guided explanation and deeper exploration; beauty, density and familiarity are choices to balance against that purpose, not universal verdicts.
+An information graphic is a tool for reasoning. Which comparisons can a reader actually make with it? Function constrains the possible forms without dictating a single design. A reporter can mark a path through a complex subject and still give the reader enough evidence to discover something else along the way.
 
 ## Frameworks & Structure
 ### 1. Why Visualize: From Information to Wisdom
-Source: chapter 1, pp. 5–23; Introduction, “The partnership of presentation and exploration.”
+*Chapter 1, pp. 5–23 and introduction on presentation and exploration.*
 
-- **Visualization as a technology**: a graphic extends what a reader can compare, remember and infer. Its success lies in the operations it makes possible, not in its status as a picture.
-- **Information and understanding**: collecting numbers does not make their relationships visible. Select, arrange and contextualize evidence so a person can recognize a meaningful pattern and test it against particulars.
-- **Presentation and exploration**: an author can guide the reader toward an insight while still providing access to information for independent inquiry. Decide how much control the audience should have; a projected slide and an interactive analytical display offer different possibilities.
-- **Reality made visible**: expose relationships that prose or a raw table makes difficult to inspect. If a sentence communicates the same information more directly, a complex graphic may not be useful.
+A claim about falling fertility invites more than a single picture. Are countries converging? Which ones have escaped the general movement? Is wealth or schooling associated with fertility? These questions require different arrangements of the data.
+
+A tangle of country lines makes one trajectory hard to follow. Pick out a few, leaving the others in gray. The remaining lines supply the context for deciding how typical the highlighted paths are. To inspect an association, make each country a point, place the two measures on separate axes and examine how closely the cloud follows the fitted line. The figures concern country averages. A projection toward replacement level in the time series has a different status from an observation. See figures 1.1–1.7.
+
+**From data to understanding.** Gathering and filtering records is already a selection from the world. Encoding them organizes them into information. Readers must decode that arrangement through their own experience, retain relationships and use them in new situations. The data–information–knowledge–wisdom hierarchy in figure 1.8 is a useful but contested simplification. No automatic transfer of understanding follows from increasing the supply of data.
+
+A visualization can extend memory and make reasoning possible for the person *making* it as well as the person reading it. Investigate a claim graphically before deciding what is worth presenting. An account of the finding and access to the evidence for other questions can share a graphic.
 
 ### 2. Forms and Functions: Visualization as a Technology
-Source: chapter 2, especially “Functions Constrain Forms,” pp. 36–43.
+*Chapter 2, pp. 25–43, especially figures 2.5–2.12.*
 
-- **Functions Constrain Forms**: more than one form can fulfill a purpose, but arbitrary forms cannot. Define the operations first: lookup, rank, compare, detect a trend, locate an event, or understand a mechanism.
-- **Question-based critique**: test a display with real questions. Can readers identify the greatest increase, compare named regions, and judge magnitudes without unnecessary search? “It looks good” is not evidence that these operations work.
-- **Template inertia**: recurring data publication makes templates efficient, but can conceal an inappropriate encoding. Revalidate the template when the question, data structure or audience changes.
-- **Map versus ranking**: a geographic display supports location, but scattered region labels may be poor for sorting or close comparison. Use a ranking or linked companion view when those are the actual questions.
-- **The Bubble Plague**: circles and areas can look attractive while weakening magnitude comparisons. If precise comparison matters, prefer encodings with a common positional basis. Do not use area simply because the subject has a geographic component.
-- **Form/function is not determinism**: avoid claiming a dataset has one naturally correct chart. Different questions about the same dataset legitimately require different displays.
+**Functions constrain forms.** In a comparison of South American armed forces, a soldier silhouette worth a thousand people saves an explanation of the unit. It still leaves the reader counting marks. Lists of population and spending leave the reader remembering and sorting numbers. Arrange like measures together, line up the bases and use bar lengths to perform that comparison visibly. Several arrangements may work. Figure 2.5 includes an alternative to demonstrate the choice. Publishing both would tell essentially the same story twice.
+
+A newspaper template makes recurring work fast. Before carrying it forward, ask what a reader would need to find, compare or sort. Time a few specific attempts. Difficulty is easier to see when the task names the places and quantities involved.
+
+**The bubble problem.** A bank loses half its market value. Does the 2009 circle for Santander look half as large as the one for 2007? A glance at their heights understates the fall encoded by their areas. Restoring the labels permits an accurate lookup, but the reader now owes the answer to the numbers. Try the comparison with those numbers covered.
+
+Circle size on a county map can still reveal a broad pattern. Large urban margins for Kerry stand out against many smaller margins for Bush across suburban and rural counties. That comparison concerns the geographical distribution of the margins. It need not support precise estimates of individual differences.
 
 ### 3. The Beauty Paradox: Art and Communication
-Source: chapter 3, pp. 43–71; “The Visualization Wheel,” “Is All ‘Chartjunk’ Junk?”
+*Chapter 3, pp. 45–71. Visualization wheel, figure 3.2, adapted from an idea in Joan Costa’s La Esquemática.*
 
-**The Visualization Wheel**, also called the **tension wheel**, is a subjective planning device. Its six axes are:
+The **visualization wheel** or **tension wheel** places six design decisions across a circle. Where does a draft sit along each diameter? Compare a second draft against the first. Positions express a designer’s judgment, with no calibrated quality score.
 
 | Axis | What is being balanced | Decision use |
 |---|---|---|
-| **Abstraction–Figuration** | Conventional symbols versus resemblance to physical things | Use realism where recognition matters; abstraction where relationships matter. |
+| **Abstraction–Figuration** | Symbols and physical resemblance | Recognize a scene through depiction or isolate a relation schematically. |
 | **Functionality–Decoration** | Comprehension work versus added ornamental material | Keep useful visual styling distinct from decoration without pretending all decoration is harmful. |
-| **Density–Lightness** | Amount of data relative to available space | Judge by task, time and audience; density can support useful comparisons. |
+| **Density–Lightness** | Amount of information in the available space | Leave room for comparisons that matter to this audience. |
 | **Multidimensionality–Unidimensionality** | Layers of depth and different ways to encode information | Offer overview plus detail where readers benefit from multiple questions. |
 | **Originality–Familiarity** | Novel forms versus learned conventions | Spend learning effort only where the new form earns it. |
 | **Novelty–Redundancy** | Many things explained once versus important things reinforced in multiple ways | Retain redundancy that helps readers decode or remember the relationship. |
 
-- **Not a quantitative score**: Cairo explicitly warns that wheel positions are subjective. Do not assign scientific quality ratings or pretend a 10% move on an axis is an empirically calibrated improvement.
-- **Depth versus complexity**: a familiar form can be simple to decode yet rich in information; a novel form can be difficult yet shallow. Count neither marks nor novelty as a proxy for insight.
-- **Audience knowledge** includes familiarity with the topic and with the graphic form. A well-informed reader may still need help with an unfamiliar encoding.
-- **Cairo's disagreement with Tufte**: Cairo supports respect for evidence and reduction of distracting clutter but questions whether maximizing data-ink always improves understanding. Helpful gridlines, redundant labels or unobtrusive illustrations can improve a task. He also distinguishes an author's aesthetic judgment from experimentally established performance.
-- **Decoration and memory**: the research discussed in the book gives a more mixed picture than an absolute prohibition. It does not establish that illustration always improves comprehension or that decoration is harmless. Test the actual graphic and task.
+**Brazilian prisons, figures 3.1–3.9.** Three headlines establish an unusually large increase in the prison population, a continuing rise and insufficient accommodation. A reader in Acre has a further question. How many inmates compete for each place there? More than two in this account. Readers elsewhere can locate their own states, compare them with others and inspect national averages. A compact account of the trend alone would remove that use. Repeating a point in text and in a chart helps entry. Giving the state breakdown adds depth. These are different decisions on the wheel.
+
+Subject knowledge and visual vocabulary matter separately. The reader of a specialist paper may recognize both the disorders and the convention for representing their co-occurrence in families. A familiar chart can contain considerable depth. An exotic form with very little information can be difficult to decode.
+
+**Data-ink and embellishment, pp. 64–68.** Tufte’s data-ink ratio compares ink devoted to data with total ink. Taking this aim to its limit raises a testable question. Does stripping the chart improve understanding or recall? In a comparison of embellished work by Nigel Holmes with plainer counterparts, questions about content detected no significant advantage for either treatment. On surprise tests after five minutes or three weeks, participants recalled topics and contents of the embellished charts better. Method, small groups and limited diversity constrain that result, among the objections raised by Stephen Few. These results give reason to question a categorical ban on illustration. They cannot prescribe a treatment for another readership.
 
 ### 4. The Complexity Challenge: Presentation and Exploration
-Source: chapter 4, pp. 73–93, especially “Graphics Don't ‘Simplify’ Information” and “Finding Balance.”
+*Chapter 4, pp. 73–93, especially figures 4.11 and following.*
 
-- **Clarify rather than impoverish**: graphics organize complex information so it can be understood. Removing necessary variables can make a display easier while making the analysis worse.
-- **Layered information**: provide an entry point or summary, then meaningful inner layers. Order those layers according to the reader's likely questions; allow self-directed exploration when the medium permits it.
-- **Editorial selection remains necessary**: depth does not mean including everything. Retain information relevant to the focus and to checking it; omit irrelevant complexity.
-- **Counteract underestimation of readers**: Cairo suggests deliberately considering a denser and more multidimensional version. His numerical suggestion is a personal heuristic, expressly not a scientific rule.
-- **Attention is an entrance, not the destination**: an eye-catching figure or visual surprise should lead into information the reader can examine. A dramatic opening without explanatory depth is a shallow graphic.
+Organize complexity in levels. A headline, introduction and a first image give the reader a reason to enter. Inside, a sequence can explain a process or let readers choose what they need. Removing an important dimension for the sake of a quick opening impoverishes the explanation.
+
+A personal corrective for underestimating readers is to push density and multidimensionality at least another 10 percent on the wheel and see what becomes possible. The percentage expresses an inclination to experiment. It has no empirical scale. An eye-catching opening also depends on the expectations of the particular publication.
+
+**Greater novelty calls for more help.** In the Brazilian electoral compass, the familiar district map stands beside an unfamiliar radar chart. Each radius corresponds to a state, grouped by region in roughly its position on the map. A candidate’s colored trace reaches farther outward with a larger vote share. Rousseff’s red line stretches toward the northeast, Serra’s blue one toward the south. This choice brings out a regional pattern at the expense of exact state comparisons. Explain the mechanics and give readers more than one way to see the connection.
 
 ### 5. The Eye and the Visual Brain
-Source: chapter 5, pp. 97–110.
+*Chapter 5, pp. 97–110.*
 
-- **Perception is active**: the reader does not receive a perfect internal copy of the page. Contrast, peripheral signals, prior knowledge and attention influence what is detected and interpreted.
-- **Foveal versus peripheral viewing**: detail requires focused inspection; motion or strong differences can attract attention away from the intended reading path. Use animation carefully, especially around evidence that must be studied.
-- **Illusions as warnings**: the apparent magnitude, depth or relation of marks can differ from their geometry. Evaluate how the graphic is perceived, not merely whether its coordinates were generated correctly.
-- **Scientific boundary**: the chapter supplies design-oriented explanations of vision from its publication era. Do not treat its simplified neuroscience as a current clinical or exhaustive cognitive model.
+An impression of seeing a whole page sharply conceals the difference between a small area of focused detail and the surrounding field. Contrast or movement in the periphery can pull the next fixation away from the line being read. Visual prominence and geometric size alone cannot tell you what the reader will see.
+
+An animated rover can unfold and reveal its parts. When the explanatory copy needs attention, continuing motion nearby competes with it. Let the sequence and the reading take turns. A few pure colors on a quiet ground similarly direct attention. Distribute the same strong contrasts everywhere and they lose their force.
 
 ### 6. Visualizing for the Mind
-Source: chapter 6, pp. 111–131, especially “Choosing Graphic Forms Based on How Vision Works.”
+*Chapter 6, pp. 111–131.*
 
-- **The Brain Loves a Difference**: use meaningful contrast to separate foreground from background and one category from another. Too many differences compete for attention.
-- **Gestalt grouping**: proximity, similarity, continuity and bounded grouping help organize a display. Cairo's illustrated usage of “Closure” includes enclosure; retain the distinction from Knaflic's separate closure/enclosure terminology rather than silently standardizing it.
-- **Grouping economy**: whitespace and alignment may differentiate sections more efficiently than heavy boxes. Add boundaries where they answer a real ambiguity.
-- **Perceptual Tasks Scale**, attributed to Cleveland and McGill: from more to less accurate for the comparison tasks discussed, **position along a common scale; position along nonaligned scales; length/direction/angle; area; volume/curvature; shading/color saturation**. The grouped entries reflect the source's presentation; this is guidance about precision, not a universal ranking of entire charts.
-- **Precision requirement**: when small differences matter, favor common aligned positions. Area or color can serve other tasks, such as spatial overview, but should not pretend to offer equally precise comparison.
-- **Relationship versus ranking**: a scatterplot reveals covariation; ranked bars or paired views reveal a different property. Choose the form that answers the question rather than automatically defaulting to the most familiar mark.
-- **Depth cues**: perspective, shading and occlusion alter perceived space. They can explain a physical object or confuse a quantitative display. A simulated shadow is not a measured third variable.
+**Detection.** A pair of pictograms may identify two kinds of factory on a map. Distinct colors make it easier to pick out the distribution of each at a glance. Choose which difference should attract attention before adding another.
+
+**Grouping.** Proximity, similarity and continuity organize separate marks into larger units. The term *closure* here includes putting boundaries around a group. Before drawing a frame, try opening up the space between groups. A boundary that does no further organizing work can itself become a distraction.
+
+**Perceptual tasks.** In the Cleveland–McGill scale as presented here, the approximate order of accuracy for estimating quantities runs from position on a common scale through position on nonaligned scales, length/direction/angle, area, volume/curvature, then shading/color saturation. A ranking of elementary estimates does not rank whole graphics.
+
+- Two series of exports show how much each country sends the other. If the issue is the trade balance, choose a direction, subtract and plot the resulting series. Otherwise the reader must estimate a changing gap between curves. See figure 6.14.
+- In the state education and obesity exercise, the ranges make proportional symbols look much alike. Separate ranked dot plots improve comparison within each measure. To ask how they vary together, put both rates for one state at the coordinates of a single point. The scatterplot exposes the association obscured by two independently sorted lists. The exercise uses illustrative state data, with no claim to current rates. See figures 6.15–6.19.
+- A map of shades or circles may serve spatial pattern recognition well. Precision at reading a particular value and ease of finding a geographic pattern can favor different forms.
+
+**Depth.** Shading invites an assumption about where the light comes from. Reverse the shading and an apparent hollow may become a raised surface. Even a button can depend on this cue.
 
 ### 7. Images in the Head
-Source: chapter 7, pp. 133–146.
+*Chapter 7, pp. 133–146.*
 
-- **Recognition and memory**: readers interpret representations through prior experience. A diagram should provide enough recognizable structure to orient them before demanding abstract interpretation.
-- **Mental models**: instructions work when the viewer can connect depiction to possible action. A beautiful illustration can still fail if it hides the part to operate or the sequence needed.
-- **Object recognition boundary**: realism is not always the most informative choice. Remove irrelevant surface detail when it interferes with recognizing the operative shape or relation, and retain it where identity depends on it.
-- **Unsettled mechanisms**: the chapter discusses competing ideas about mental imagery. Apply the communication implications cautiously; do not recast a debated account as settled brain science.
+A photograph of a cabin carries many incidental marks. In an evacuation diagram the silhouette, the handle that must be operated and a conspicuous arrow can give enough information to recognize a scene and act. Preserve the feature needed to orient the reader, then see what else the instruction can lose.
+
+Where detail is lost matters. Removing corners and junctions from the drawing of a stool can do more damage than removing an equivalent amount elsewhere. A few simple marks can still look like a face. Recognizing a particular person demands other distinctions, which a caricature can exaggerate usefully. Features, components and their configuration offer different accounts of what allows recognition. The mental mechanisms remain open to debate.
 
 ### 8. Creating Information Graphics
-Source: chapter 8, pp. 153–183.
+*Chapter 8, pp. 153–183.*
 
-Cairo's production sequence is: **define focus and reader usefulness; gather information and sketch ideas; choose the graphic form; complete research and flesh out the structure; choose visual style; produce with appropriate tools**. Research and revision may return the process to earlier steps.
+Move from focus and usefulness to preliminary research and sketches. Choose a form, complete the reporting and develop the structure. Set the style and produce the artwork with suitable tools once the parts and their sequence make sense. The reporting can change what belongs in the first sketch.
 
-- **Research before finish**: data collection can dominate the project. Identify definitions, sources and missing observations before promising a finished chart.
-- **Structure before skin**: establish reading path, order and hierarchy before choosing typefaces and palette. The Brazilian Saints case retains much of its early structure while changing its finished appearance.
-- **Multiple coordinated views**: distinct views can answer distinct questions about the same subject. Keep definitions and encodings compatible so comparison does not depend on guesswork.
-- **Relationships over isolated indicators**: the inequality/economy case combines variables to inspect how they move together, rather than assuming aggregate growth explains distribution. Label time and distinguish association from a causal account.
-- **Typography, color and structure**: use a coherent hierarchy to let the reader enter and navigate the graphic. The graphic needs explanatory copy where visual encoding alone leaves ambiguity.
+**The cost of the records.** For the Brazilian saints graphic, local dioceses led to the person who reviewed proposals before they went to the Vatican. Compiling the list and obtaining portraits of 36 candidates took four days, over half the project time. While that work continued, the structure could develop around the route to canonization. The look of a finished piece may change considerably while the first division of the material survives.
+
+**The condition in the story.** Population growth over a decade and falling fertility can coexist. That combination opens questions about supporting an aging population. The prospect of an advantage for Brazil in the demographic feature depended on an investment in education, a condition supplied by the demographers. The two series alone do not supply that conclusion.
+
+**Time as a path.** In the Brazil exercise inspired by Hannah Fairfield, put GDP and the Gini index into paired columns. Higher Gini means more inequality. Connect observations in time order and mark years along the path. From 1981 to 1993 the trace moves little horizontally while ranging widely vertically. This juxtaposition makes slow growth and large changes in inequality visible together. The historical explanation requires reporting beyond the line. See figures 8.9–8.10.
 
 ### 9. The Rise of Interactive Graphics
-Source: chapter 9, pp. 185–209; especially “Early Lessons on Interaction Design.”
+*Chapter 9, pp. 185–209.*
 
-- **Visibility**: users should see what can be done and what matters. Crucial evidence should not be hidden behind optional interactions that readers may never discover.
-- **Feedback**: an action needs a perceptible response; make the current state and successful operation evident.
-- **Constraints**: limit actions where necessary to prevent confusion or preserve the task's logic. Explain disabled or unavailable paths rather than creating apparent failure.
-- **Consistency**: similar objects should behave and look similarly; keep controls in stable locations. Interaction learning is part of the audience's workload.
-- Four interaction styles, attributed to Rogers, Sharp and Preece: **instruction** (command the display), **conversation** (exchange with it), **manipulation** (change objects or arrangement), and **exploration** (navigate a represented environment). These are not interchangeable with ordinary slide transitions.
-- **Interactive planning**: storyboard states, transitions and information access before implementation. A static export needs its own explanation and must not depend on unavailable controls.
+**Visibility and feedback.** A rollover may reward curiosity with more detail. A crucial point left there can disappear for a reader who never discovers the action. Make controls recognizable and let the display respond visibly to the action.
 
-### Part IV. Eight practitioner profiles — diversity of practice
-Source: profiles of John Grimwade; Juan Velasco and Fernando Baptista; Steve Duenes and Xaquín G.V.; Hannah Fairfield; Jan Schwochow; Geoff McGhee; Hans Rosling; Moritz Stefaner.
+**Constraints and consistency.** Limit rotation to the direction in which a model can usefully be inspected. Remove the next control when a scene ends. Keep the appearance and position of controls stable across other states so the reader can build on what has already been learned.
 
-These profiles document a range of editorial, illustrative, statistical, interactive and exploratory practices rather than a second universal method. Their existence reinforces the book's rejection of one inevitable style. This distillation prioritizes the nine method chapters; the interviews and galleries are not comprehensively reconstructed and should be reopened in the source for person-specific claims. Do not infer a practitioner's commitments merely from a profile title.
+**Navigation.** Begin with a headline and brief introduction. Shneiderman’s sequence gives an overview, lets the reader zoom and filter, then makes details available on demand. A stepwise explanation and a freely browsable display permit different choices. Tidwell’s operations include scrolling and panning, zooming, opening and closing, sorting and rearranging, searching and filtering.
+
+**Interaction styles, Rogers, Sharp and Preece.** Giving a command is instruction. Exchanging questions and responses is conversation. Moving objects, as when furnishing a small space, is manipulation. Navigating a represented place is exploration. One piece can combine them.
+
+**Two storyboards, figures 9.19–9.22.** How did Rafael Nadal adapt his game as court surfaces changed? An interview with physicist Howard Brody supplied notes on the bounce. Rough frames with annotations established how many steps the explanation needed and what would happen in each. A second set of stills tested appearance. The finished Times animation developed the two plans further. A convincing still cannot settle whether the sequence explains the movement.
+
+### Part IV. Ten practitioner profiles
+
+The positions below belong to the individual interviews. How much discovery should be left to the reader? The answers in profiles 1 and 8 pull in different directions.
+
+1. **John Grimwade, pp. 213, 217, 219.** A reader of a news story should be able to follow an editorial path without taking on the editor’s job. Divide the story into intelligible parts and give them a hierarchy. Pencil roughs are cheap to abandon if an editor changes the focus. Time invested in finished artwork can make a weak plan hard to discard.
+2. **Juan Velasco and Fernando Baptista, pp. 233, 239, 244–246.** At National Geographic a story team planned the mix of assets. In Velasco’s population account, 7,000 tiny dots representing a million people apiece proved hard to see. A grid of people retained the unit and gave the subject a human presence. In Baptista’s Sagrada Família reconstruction, photographs of partial models and calculations of dimensions exposed a five-yard mismatch for one tower. Preparing an illustration could itself uncover a reporting problem.
+3. **Steve Duenes and Xaquín G.V., pp. 254–257.** Reporting can start on the graphics desk. Shan Carter’s investigation of Steve Jobs’s patents joined development and reporting. Deep specialization helps with difficult cartography or programming. Improvisation under reporting constraints may draw more on a generalist’s range. The mix has no fixed ratio.
+4. **Hannah Fairfield, pp. 267, 271.** When an editor requests a specific chart, reopen the story with the editor. Independence for the graphics desk requires support from senior editors, a clear expectation of initiative and a leader willing to stand behind the designer’s judgment while other desks learn to trust it.
+5. **Jan Schwochow, p. 287.** A prose account of Dieter Rams’s influences suggested a timeline crossed with a network. Dates preserve the historical order while links make relationships across schools of design visible.
+6. **Geoff McGhee, pp. 295, 301.** Research visualization can preserve a body of data for exploration. Journalism can make a cogent point in public language. An interactive research publication can use both capacities and invite readers into the investigation.
+7. **Hans Rosling, pp. 308, 310–311.** Someone looking up a neighbor’s sale price already has a question. Someone trying to understand the housing market needs meaningful aggregation. A forecast passes through observations, models and successive editing before the audience sees a map. In live statistical explanation, analogies, changes of voice and close attention to audience response matter alongside animation.
+8. **Moritz Stefaner, pp. 317–325.** A successful interface can leave many stories to be discovered. In the Max Planck network a visitor can select an institute to inspect its partners. Clarify what success would mean with the client, annotate cheap sketches for discussion and build competing functional prototypes using real data. A first attractive solution may be only the first one tried.
+9. **Gregor Aisch and Jan Willem Tulp, pp. 326, 333–341.** Two separate practices share an interview. Aisch’s dissertation graphic gave every line a place and marked the passages identified as plagiarized in red, making their extent visible in one view. For *Ghost Counties*, a challenge discouraged conventional maps. Tulp explored housing vacancy through unconventional scatterplots, even though the census observations came organized by geography.
+10. **Stefanie Posavec, pp. 342–348.** Manual counting and thematic marking of *On the Road* supported an interpretation of its rhythm. In *Sentence Drawings* each sentence ends with a right turn, length controls the segment and color indicates theme. This differs from *Literary Organism* and from the coded comparison of six Darwin editions with Greg McInerny. Faithful encoding can support a subjective experience of the work, including wonder. Fast extraction of facts was never the sole aim.
 
 ## Worked Example
-In the regional unemployment example, a familiar map presents values by location and shades regions relative to an average. Cairo tests it by asking where unemployment increased or decreased most and how named regions compare. Those tasks require slow searches despite the map's familiarity. The repair is to choose a representation that makes those comparisons direct, while preserving geographic context where it remains relevant. A ranked aligned display and a map may work together, because rank and location are different questions. This example illustrates function constraining form: it does not prove maps are generally inferior or that a single chart can satisfy every reader operation.
+**Spain’s October unemployment graphic, pp. 36–38, figures 2.6–2.7.** The figures are percentage changes from the preceding month. A region below the national average of +0.82% may still have experienced an increase. Cantabria at +0.54% is one. Shading by the average cannot tell a reader which regions actually saw a decline.
+
+Try to find the greatest rise, the largest drop and the order of Madrid, La Rioja and Canarias in under five seconds per question. On the map, first find scattered labels, hold their numbers in memory, order them and compare. In the companion chart, line up the bars at zero, sort by change and keep the values. Canarias at +3.42% heads the list, ahead of Madrid at +2.33% and La Rioja at +1.02%. Baleares at −4.27% is at the other end. A separate marker locates the national average.
+
+Keep the smaller map when location matters. It reveals the concentration of worsening conditions in the southeast that disappears in the ranking. Each view earns its space by answering a question that is awkward in the other.
 
 ## Decision Rules & Judgment
 - If no one can state the questions a graphic should answer, define them before selecting the visual form.
@@ -114,7 +138,7 @@ In the regional unemployment example, a familiar map presents values by location
 - If a familiar template makes the question hard to answer, redesign the encoding rather than its palette.
 - If simplification removes a necessary dimension, restore it in a readable layer or linked display.
 - If a graphic is dense but readable and useful, do not discard information merely to make it airy.
-- If a rule about beauty or data-ink is an author's preference, do not present it as a universal experimental result.
+- Ask separately whether people understood a chart on first viewing and whether they remembered it later.
 - If the information is essential, make it available without relying on an undiscovered interaction.
 - If several forms serve different tasks, coordinate them instead of declaring one universally correct.
 
@@ -123,4 +147,4 @@ In the regional unemployment example, a familiar map presents values by location
 2. Function constrains form without uniquely determining it.
 3. Depth, complexity and decoration are different dimensions.
 4. Layering can combine a guided message with independent inquiry.
-5. Preserve the distinction between design intuition, source evidence and current scientific knowledge.
+5. Give a new visual form enough explanation for the reader to enter it.

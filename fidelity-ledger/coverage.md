@@ -1,5 +1,7 @@
 # Coverage and fidelity record
 
+> This record describes the September 2026 build. See the [December source review](depth-review-2026-12-27.md) for the revised references and [allocation comparison](depth-allocation-2026-12-27.md) for the current counts. In particular, Cairo has ten profiles in addition to nine method chapters. Williams has fifteen numbered lessons and separate back matter. The nine groups in the PowerPoint essay are editorial divisions.
+
 This build uses targeted, evidence-directed reading for the user's requested expert. It is not a claim of exhaustive reading. Source-local Markdown ranges and PDF page requests are recorded separately; they are not interchangeable units of coverage. All references are original paraphrases and applications, with frameworks and authors identified.
 
 ## Source coverage

@@ -1,0 +1,82 @@
+{
+  "duarte-resonate": {
+    "unique_lines": 2101,
+    "repeated_lines": 0,
+    "input_tokens": 30346,
+    "unresolved": [],
+    "coverage_fraction": 0.33816191855786254,
+    "budget_alert": false
+  },
+  "duarte-slideology": {
+    "unique_lines": 3162,
+    "repeated_lines": 0,
+    "input_tokens": 32491,
+    "unresolved": [],
+    "coverage_fraction": 0.40419276492394224,
+    "budget_alert": false
+  },
+  "reynolds-presentation-zen": {
+    "unique_lines": 3230,
+    "repeated_lines": 0,
+    "input_tokens": 43698,
+    "unresolved": [],
+    "coverage_fraction": 0.37610619469026546,
+    "budget_alert": true
+  },
+  "muller-brockmann-grid-systems": {
+    "unique_lines": 2820,
+    "repeated_lines": 0,
+    "input_tokens": 23736,
+    "unresolved": [],
+    "coverage_fraction": 0.19075965636203748,
+    "budget_alert": false
+  },
+  "lupton-thinking-with-type": {
+    "unique_lines": 2372,
+    "repeated_lines": 0,
+    "input_tokens": 22459,
+    "unresolved": [],
+    "coverage_fraction": 0.16750229503566133,
+    "budget_alert": false
+  },
+  "williams-non-designers-design-book": {
+    "unique_lines": 2005,
+    "repeated_lines": 0,
+    "input_tokens": 23646,
+    "unresolved": [],
+    "coverage_fraction": 0.16109593443676684,
+    "budget_alert": false
+  },
+  "cairo-functional-art": {
+    "unique_lines": 2290,
+    "repeated_lines": 0,
+    "input_tokens": 33516,
+    "unresolved": [],
+    "coverage_fraction": 0.1415677546983185,
+    "budget_alert": false
+  },
+  "tufte-envisioning-information": {
+    "unique_lines": 1326,
+    "repeated_lines": 0,
+    "input_tokens": 20414,
+    "unresolved": [],
+    "coverage_fraction": 0.2802197802197802,
+    "budget_alert": false
+  },
+  "tufte-cognitive-style-powerpoint": {
+    "unique_lines": 1185,
+    "repeated_lines": 0,
+    "input_tokens": 13375,
+    "unresolved": [],
+    "coverage_fraction": 0.3261767134599505,
+    "budget_alert": false
+  },
+  "knaflic-storytelling-with-data": {
+    "unique_lines": 1952,
+    "repeated_lines": 0,
+    "input_tokens": 24418,
+    "unresolved": [],
+    "coverage_fraction": 0.18059024886668518,
+    "budget_alert": false
+  }
+}
