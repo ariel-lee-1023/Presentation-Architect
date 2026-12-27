@@ -1,0 +1,166 @@
+{
+  "profile": "published-repo",
+  "date": "2026-12-27",
+  "scope": "Discovery, reference structure, links from the core and advisory sizes. The separate scans cover the core and references. These checks do not assess expert performance.",
+  "checks": {
+    "errors": [],
+    "warnings": [],
+    "facts": {
+      "skill_root": ".",
+      "discovery_entry": ".agents/skills/presentation-architect",
+      "layout": "published-repo",
+      "license": {
+        "spdx_id": "MIT",
+        "standard_text": true,
+        "copyright_notices": [
+          "Copyright (c) 2026 Ariel Lee"
+        ]
+      },
+      "master_body_tokens": 4111,
+      "master_budget": 4400,
+      "master_capabilities": 7,
+      "master_guideline": 4500,
+      "budget_kind": "advisory",
+      "references": {
+        "reference-cairo-functional-art.md": {
+          "tokens": 5364,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 19,
+          "budget": 9838
+        },
+        "reference-duarte-resonate.md": {
+          "tokens": 6213,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 9,
+          "budget": 10298
+        },
+        "reference-duarte-slideology.md": {
+          "tokens": 6593,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 12,
+          "budget": 11307
+        },
+        "reference-knaflic-storytelling-with-data.md": {
+          "tokens": 4956,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 10,
+          "budget": 10650
+        },
+        "reference-lupton-thinking-with-type.md": {
+          "tokens": 4420,
+          "guideline": 19500,
+          "cap": 19500,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "technical",
+          "sections": 3,
+          "budget": 7540
+        },
+        "reference-muller-brockmann-grid-systems.md": {
+          "tokens": 5357,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 24,
+          "budget": 10648
+        },
+        "reference-reynolds-presentation-zen.md": {
+          "tokens": 6137,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 11,
+          "budget": 8275
+        },
+        "reference-tufte-cognitive-style-powerpoint.md": {
+          "tokens": 3924,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 9,
+          "budget": 7800
+        },
+        "reference-tufte-envisioning-information.md": {
+          "tokens": 4530,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 6,
+          "budget": 6974
+        },
+        "reference-williams-non-designers-design-book.md": {
+          "tokens": 4889,
+          "guideline": 14000,
+          "cap": 14000,
+          "budget_kind": "advisory",
+          "depth": "study",
+          "type": "text",
+          "sections": 15,
+          "budget": 9109
+        }
+      },
+      "books": 10
+    }
+  },
+  "instruction_scans": {
+    "core": {
+      "low": 0,
+      "medium": 0,
+      "high": 0
+    },
+    "references": {
+      "low": 0,
+      "medium": 0,
+      "high": 0
+    }
+  },
+  "tools_sha256": {
+    "validate_library.py": "645264caa673de3cf5886009fc4644642feede423c27753ecbd9ada84fec56a6",
+    "published_layout.py": "43a361b800d2ba34a4072a9ca71ebed857a0c539aec92e679ea9d52ebf3d764a",
+    "reference_budget.py": "11623c9270c5a8c6f9be618c360c2c75d65580e54cedf16b2460b5f8b0aae096",
+    "scan_generated_skill.py": "be4a5a83dca864b535c8012d5f25643592662611ca92ea807b9d25487fa4304f"
+  },
+  "runtime_sha256": {
+    "SKILL.md": "6d334cd40194fe1f56e779991c964b24f27e01e17bb4b032e11539da4b66d18c",
+    "references/reference-cairo-functional-art.md": "2170d115dfd7af1e7eb9e9f65a0438dc5db72d11bbe7c8baf25d695af67d3f00",
+    "references/reference-duarte-resonate.md": "4e47175ae09be7f541adcd52cadda12efd3e10a1b99f41cc8858a0fcddbb1548",
+    "references/reference-duarte-slideology.md": "9b390d3934dd2b41103e881c5962a26a5a79ca08210f85b496621922484e1234",
+    "references/reference-knaflic-storytelling-with-data.md": "03a75beed5dc715717835f420871d45a8ac2fdb6677816b4f23737c873eb9e80",
+    "references/reference-lupton-thinking-with-type.md": "dabcb1ad6aa30fe9dab057c55232483c6dc06acaa17b6171d6774c23e7bc8504",
+    "references/reference-muller-brockmann-grid-systems.md": "7605d81e9f4d1746c6f1cfe55b41f05039e088bf9c5a6fb4f3d44a2935024eba",
+    "references/reference-reynolds-presentation-zen.md": "ed9a7502f7436b7dc178fc48dc08de6e0ba09c40356ab3add612a6f87865a154",
+    "references/reference-tufte-cognitive-style-powerpoint.md": "7679f1b6690aaf572eb4d8faf9ce7a3e67ef9175962936742fbb3f95cdade8b8",
+    "references/reference-tufte-envisioning-information.md": "9c11bdefdd0eacf244004c8e2a86c0cd9c1e7b7d5fa14841883a2c46d0f5a5a6",
+    "references/reference-williams-non-designers-design-book.md": "7b67d9ade5614ff0d9c8013abf20d758da83ca03c155386599ea72fcc2b9fd98"
+  },
+  "metadata_change": {
+    "prior_commit": "f1bebbab961470fddc3b7ec5d2b47462309c3c82",
+    "file": "references/reference-tufte-cognitive-style-powerpoint.md",
+    "prior_sha256": "9e14199369f3471d7490f14cfb85525d6051759b3758a63a44ce2382d5cd4bcd",
+    "reason": "The source is an unchaptered essay. The nine reading groups are editorial. The numeric field lets a reader reproduce the measurement."
+  }
+}

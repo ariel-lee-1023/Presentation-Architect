@@ -1,5 +1,5 @@
 # The Cognitive Style of PowerPoint — Edward R. Tufte
-**Format**: Illustrated essay in English | **Pages**: 28 PDF pages | **Sections**: Nine reading groups in an unchaptered essay | **Depth**: study
+**Format**: Illustrated essay in English | **Pages**: 28 PDF pages | **Sections**: 9 editorial reading groups in a single unchaptered essay | **Depth**: study
 
 **Edition**: Graphics Press, September 2003, including the postscript. The title and date on p. 1 identify this text independently of the subtitle associated with later editions.
 
